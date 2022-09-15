@@ -5,9 +5,9 @@
 3. Run the `.gitreload.sh` provided within the module atleast once to pull all vendors. (**Note: You can re-run it latter to pull latest vendor updates**) 
 
 ## ━ Sandboxes:
-- [**Lua**]:
+- **Lua**:
   - [APIs](https://github.com/ov-studio/Vital.sandbox/wiki/API:-Lua)
   - [Usage](https://github.com/ov-studio/Vital.sandbox/wiki/Sandbox:-Lua)
-- [**JS**]:
+- **JS**:
   - [APIs](https://github.com/ov-studio/Vital.sandbox/wiki/API:-JS)
   - [Usage](https://github.com/ov-studio/Vital.sandbox/wiki/Sandbox:-JS)
