@@ -2,19 +2,10 @@
 
 Lua provides built in `math` module by default, however it lacks certain special vendors & classes that are essentially required for most of the generic cases such as `Quat`, `Matrix` etc; thus, the extension!
 
-## ━ How to Import?
-
-It gets imported automatically by default whenever you initialize `assetify`.
-
-```lua
---Declare it globally only once
-loadstring(exports.assetify_library:import())()
-```
-
 ## ━ Modules
 
-- [**Quat**](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Math:-Quat)
-- [**Matrix**](https://github.com/ov-sa/Assetify-Library/wiki/Feature:-Math:-Matrix)
+- [**Quat**](https://github.com/ov-studio/Vital.sandbox/wiki/Feature:-Math:-Quat)
+- [**Matrix**](https://github.com/ov-studio/Vital.sandbox/wiki/Feature:-Math:-Matrix)
 
 ## ━ APIs
 > ### ℹ️ Note:
