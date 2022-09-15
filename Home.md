@@ -1,1 +1,9 @@
-Welcome to the Vital.sandbox wiki!
+## ━ How to get started?
+
+1. Head over to [Vital.kit's Releases](https://github.com/ov-studio/Vital.sandbox/releases) and download the latest build.
+2. Link the module w/ your project as you would normally do.
+3. Run the `.gitreload.sh` provided within the module atleast once to pull all vendors. (**Note: You can re-run it latter to pull latest vendor updates**) 
+
+## ━ Supported Sandboxes:
+- [**Lua**]()
+- [**JS**]()
