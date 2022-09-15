@@ -1,5 +1,5 @@
-### ━ Sandbox
-  - Lua
+### ━ Sandboxes
+  - **━ Lua**
     - [Table](https://github.com/ov-studio/Vital.sandbox/wiki/Feature:-Table)
     - [Math](https://github.com/ov-studio/Vital.sandbox/wiki/Feature:-Math)
       - [Quat](https://github.com/ov-studio/Vital.sandbox/wiki/Feature:-Math:-Quat)
