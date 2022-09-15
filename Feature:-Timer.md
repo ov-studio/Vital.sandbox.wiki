@@ -1,6 +1,6 @@
 ## ━ What's the Objective?
 
-Timer are useful when you've to repeat specific handler at some specified interval for `n` times. MTA's built in Timers are trash for direct usage especially if you've to pass arguments such as tables since by default `Arguments` aren't passed by reference. 
+Timer are useful when you've to repeat specific handler at some specified interval for `n` times; However, by default Lua doesn't offer timers out of the box. 
 
 ## ━ APIs
 
