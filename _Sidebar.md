@@ -1,5 +1,5 @@
 ### ━ Sandboxes
-  - **━ Lua**
+  - **━ Lua:**
     - [Table](https://github.com/ov-studio/Vital.sandbox/wiki/Feature:-Table)
     - [Math](https://github.com/ov-studio/Vital.sandbox/wiki/Feature:-Math)
       - [Quat](https://github.com/ov-studio/Vital.sandbox/wiki/Feature:-Math:-Quat)
@@ -9,3 +9,4 @@
     - [File System](https://github.com/ov-studio/Vital.sandbox/wiki/Feature:-File-System)
     - [Timer](https://github.com/ov-studio/Vital.sandbox/wiki/Feature:-Timer)
     - [Threader](https://github.com/ov-studio/Vital.sandbox/wiki/Feature:-Threader)
+  - **━ JS:**
