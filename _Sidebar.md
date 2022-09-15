@@ -1,12 +1,12 @@
 ### ━ Sandboxes
   - **━ Lua:**
-    - [Table](https://github.com/ov-studio/Vital.sandbox/wiki/Feature:-Table)
-    - [Math](https://github.com/ov-studio/Vital.sandbox/wiki/Feature:-Math)
-      - [Quat](https://github.com/ov-studio/Vital.sandbox/wiki/Feature:-Math:-Quat)
-      - [Matrix](https://github.com/ov-studio/Vital.sandbox/wiki/Feature:-Math:-Matrix)
-    - [String](https://github.com/ov-studio/Vital.sandbox/wiki/Feature:-String)
-    - [Namespacer](https://github.com/ov-studio/Vital.sandbox/wiki/Feature:-Namespacer)
-    - [File System](https://github.com/ov-studio/Vital.sandbox/wiki/Feature:-File-System)
-    - [Timer](https://github.com/ov-studio/Vital.sandbox/wiki/Feature:-Timer)
-    - [Threader](https://github.com/ov-studio/Vital.sandbox/wiki/Feature:-Threader)
+    - [Table](https://github.com/ov-studio/Vital.sandbox/wiki/Feature:-Lua:-Table)
+    - [Math](https://github.com/ov-studio/Vital.sandbox/wiki/Feature:-Lua:-Math)
+      - [Quat](https://github.com/ov-studio/Vital.sandbox/wiki/Feature:-Lua:-Math:-Quat)
+      - [Matrix](https://github.com/ov-studio/Vital.sandbox/wiki/Feature:-Lua:-Math:-Matrix)
+    - [String](https://github.com/ov-studio/Vital.sandbox/wiki/Feature:-Lua:-String)
+    - [Namespacer](https://github.com/ov-studio/Vital.sandbox/wiki/Feature:-Lua:-Namespacer)
+    - [File System](https://github.com/ov-studio/Vital.sandbox/wiki/Feature:-Lua:-File-System)
+    - [Timer](https://github.com/ov-studio/Vital.sandbox/wiki/Feature:-Lua:-Timer)
+    - [Threader](https://github.com/ov-studio/Vital.sandbox/wiki/Feature:-Lua:-Threader)
   - **━ JS:**
