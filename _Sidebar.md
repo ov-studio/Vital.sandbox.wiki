@@ -9,8 +9,8 @@
       - [Quat](https://github.com/ov-studio/Vital.sandbox/wiki/Sandbox:-Lua:-Math:-Quat)
       - [Matrix](https://github.com/ov-studio/Vital.sandbox/wiki/Sandbox:-Lua:-Math:-Matrix)
     - [String](https://github.com/ov-studio/Vital.sandbox/wiki/Sandbox:-Lua:-String)
-    - [Namespacer](https://github.com/ov-studio/Vital.sandbox/wiki/Sandbox:-Lua:-Namespacer)
+    - [Namespace](https://github.com/ov-studio/Vital.sandbox/wiki/Sandbox:-Lua:-Namespace)
     - [File System](https://github.com/ov-studio/Vital.sandbox/wiki/Sandbox:-Lua:-File-System)
     - [Timer](https://github.com/ov-studio/Vital.sandbox/wiki/Sandbox:-Lua:-Timer)
-    - [Threader](https://github.com/ov-studio/Vital.sandbox/wiki/Sandbox:-Lua:-Threader)
+    - [Thread](https://github.com/ov-studio/Vital.sandbox/wiki/Sandbox:-Lua:-Thread)
   - **━ [JS:](https://github.com/ov-studio/Vital.sandbox/wiki/Sandbox:-JS)**
