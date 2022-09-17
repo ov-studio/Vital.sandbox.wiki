@@ -75,6 +75,18 @@ local string: result = table.inspect(
 
 ---
 
+### ━ table.print() (Shared)
+##### @Objective: Prints human readable format of the table.
+```lua
+local string: result = table.print(
+  table: baseTable,
+  bool: showHidden, --(Optional) Enabling this recursively prints all available metadatas. (If any)
+  int: limit --(Optional) Recursive limit. By default its restricted to 1.
+)
+```
+
+---
+
 ### ━ table.keys() (Shared)
 ##### @Objective: Retrieves a list of keys an existing table.
 ```lua
