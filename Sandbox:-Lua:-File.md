@@ -3,10 +3,29 @@
 File module simulates file system as may have been observed in other languages (`Javascript` for example). Custom file manager module was essentially needed for sandbox implementation.
 
 ## ━ APIs
+
+### ━ file:resolve() (Shared)
+##### @Objective: Resolves & returns resolved path.
+```lua
+local string: result = file:resolve(
+  string: path
+)
+```
+
+---
+
 ### ━ file:exists() (Shared)
 ##### @Objective: Verifies whether the specified file exists.
 ```lua
 local bool: result = file:exists(
+  string: path
+)
+```
+
+### ━ file:size() (Shared)
+##### @Objective: Retrieves size of file.
+```lua
+local int: result = file:size(
   string: path
 )
 ```
@@ -58,15 +77,4 @@ result: {
     file = string: file --Name of file. (If detected any)
     directory = string: directory  --Directory list the file is located within. (If detected any)
 }
-```
-
----
-
-### ━ file:resolveURL() (Shared)
-##### @Objective: Resolves & returns resolved url.
-```lua
-local string: result = file:resolveURL(
-  string: path, --This can be relative path such as "@/dirA/dirB/dirC/.../.../dirD/file.json", "~/dirA/dirB/dirC/.../.../dirD/file.json", "dirB/dirC/.../.../dirD/file.json" etc
-  string: chroot --(Optional) If specified resolver will be limited within specified chroot's scope
-)
 ```
