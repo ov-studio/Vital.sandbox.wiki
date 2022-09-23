@@ -3,7 +3,7 @@
   - **━ JS**
 
 ### ━ Sandboxes
-  - **━ [Lua:](https://github.com/ov-studio/Vital.sandbox/wiki/Sandbox:-Lua)**
+  - **━ Lua:**
     - [Namespace](https://github.com/ov-studio/Vital.sandbox/wiki/Sandbox:-Lua:-Namespace)
     - [Thread](https://github.com/ov-studio/Vital.sandbox/wiki/Sandbox:-Lua:-Thread)
     - [Timer](https://github.com/ov-studio/Vital.sandbox/wiki/Sandbox:-Lua:-Timer)
@@ -14,4 +14,4 @@
     - [String](https://github.com/ov-studio/Vital.sandbox/wiki/Sandbox:-Lua:-String)
     - [File](https://github.com/ov-studio/Vital.sandbox/wiki/Sandbox:-Lua:-File)
     - [Engine](https://github.com/ov-studio/Vital.sandbox/wiki/Sandbox:-Lua:-Engine)
-  - **━ [JS:](https://github.com/ov-studio/Vital.sandbox/wiki/Sandbox:-JS)**
+  - **━ JS:**
