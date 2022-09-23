@@ -62,21 +62,3 @@ local bool: result = file:write(
   string: data
 )
 ```
-
----
-
-### ━ file:parseURL() (Shared)
-##### @Objective: Parses url & returns all possible known datas.
-```lua
-local table: result = file:parseURL(
-  string: path
-)
-
-result: {
-    pointer = string: pointer, --rootDir (~/url) / localDir (@/url) / false
-    url = string: url
-    extension = string: extension, --Extension of file. (If detected any)
-    file = string: file --Name of file. (If detected any)
-    directory = string: directory  --Directory list the file is located within. (If detected any)
-}
-```
