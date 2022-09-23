@@ -22,6 +22,8 @@ local bool: result = file:exists(
 )
 ```
 
+---
+
 ### ━ file:size() (Shared)
 ##### @Objective: Retrieves size of file.
 ```lua
