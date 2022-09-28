@@ -1,19 +1,13 @@
 ## ━ What's the Objective?
 
-Vital exposes engine/application's specific APIs for sandboxing purposes.
+Vital exposes custom crypto module to suit various sandboxing strategies since Lua provides none natively.
 
 ## ━ APIs
 
-### ━ engine.getSystemTick() (Shared)
-##### @Objective: Retrieves system's tick.
+### ━ crypto:sha256() (Shared)
+##### @Objective: Retrieves SHA256 hash of provided buffer.
 ```lua
-local int: result = engine.getSystemTick()
-```
-
----
-
-### ━ engine.getApplicationTick() (Shared)
-##### @Objective: Retrieves application's tick.
-```lua
-local int: result = engine.getApplicationTick()
+local string: result = crypto:sha256(
+  string: buffer
+)
 ```
