@@ -14,4 +14,5 @@
     - [String](https://github.com/ov-studio/Vital.sandbox/wiki/Sandbox:-Lua:-String)
     - [File](https://github.com/ov-studio/Vital.sandbox/wiki/Sandbox:-Lua:-File)
     - [Engine](https://github.com/ov-studio/Vital.sandbox/wiki/Sandbox:-Lua:-Engine)
+    - [Crypto](https://github.com/ov-studio/Vital.sandbox/wiki/Sandbox:-Lua:-Crypto)
   - **━ JS:**
