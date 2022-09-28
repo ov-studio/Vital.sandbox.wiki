@@ -62,3 +62,13 @@ local bool: result = file:write(
   string: data
 )
 ```
+
+---
+
+### ━ file:fetchContents() (Shared)
+##### @Objective: Retrieves content of specified path.
+```lua
+local table: result = file:fetchContents(
+  string: path
+)
+```
