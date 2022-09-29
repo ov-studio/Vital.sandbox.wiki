@@ -5,7 +5,7 @@ Vital exposes custom crypto module to suit various sandboxing strategies since L
 ## ━ APIs
 
 ### ━ crypto:sha1() (Shared)
-##### @Objective: Retrieves SHA256 hash of provided buffer.
+##### @Objective: Retrieves SHA1 hash of provided buffer.
 ```lua
 local string: result = crypto:sha1(
   string: buffer
@@ -15,7 +15,7 @@ local string: result = crypto:sha1(
 ---
 
 ### ━ crypto:sha224() (Shared)
-##### @Objective: Retrieves SHA256 hash of provided buffer.
+##### @Objective: Retrieves SHA224 hash of provided buffer.
 ```lua
 local string: result = crypto:sha224(
   string: buffer
@@ -35,7 +35,7 @@ local string: result = crypto:sha256(
 ---
 
 ### ━ crypto:sha384() (Shared)
-##### @Objective: Retrieves SHA256 hash of provided buffer.
+##### @Objective: Retrieves SHA384 hash of provided buffer.
 ```lua
 local string: result = crypto:sha384(
   string: buffer
@@ -45,7 +45,7 @@ local string: result = crypto:sha384(
 ---
 
 ### ━ crypto:sha512() (Shared)
-##### @Objective: Retrieves SHA256 hash of provided buffer.
+##### @Objective: Retrieves SHA512 hash of provided buffer.
 ```lua
 local string: result = crypto:sha512(
   string: buffer
