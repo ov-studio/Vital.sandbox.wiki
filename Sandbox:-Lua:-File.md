@@ -69,6 +69,7 @@ local bool: result = file:write(
 ##### @Objective: Retrieves content of specified path.
 ```lua
 local table: result = file:fetchContents(
-  string: path
+  string: path,
+  bool: fetchDirs
 )
 ```
