@@ -51,3 +51,28 @@ local string: result = crypto:sha512(
   string: buffer
 )
 ```
+
+---
+
+### ━ crypto:encrypt() (Shared)
+##### @Objective: Encrypts buffer using specified alogrithm.
+```lua
+local string: result, string: iv = crypto:encrypt(
+  string: mode,
+  string: buffer,
+  string: key
+)
+```
+
+---
+
+### ━ crypto:decrypt() (Shared)
+##### @Objective: Decrypts buffer using specified alogrithm.
+```lua
+local string: result, string: iv = crypto:decrypt(
+  string: mode,
+  string: buffer,
+  string: key,
+  string: iv
+)
+```
