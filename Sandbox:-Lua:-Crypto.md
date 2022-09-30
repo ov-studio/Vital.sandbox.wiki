@@ -1,6 +1,6 @@
 ## ━ What's the Objective?
 
-Vital exposes custom crypto module (hashing, encrypting/decrypting, encoding/decoding) to suit various sandboxing strategies since Lua provides none natively.
+Vital exposes custom crypto module (hashing, encoding/decoding, encrypting/decrypting) to suit various sandboxing strategies since Lua provides none natively.
 
 ## ━ Hash Modes
   - `SHA1`
@@ -17,7 +17,7 @@ Vital exposes custom crypto module (hashing, encrypting/decrypting, encoding/dec
 ## ━ APIs
 
 ### ━ crypto:hash() (Shared)
-##### @Objective: Hashes buffer using specified alogrithm.
+##### @Objective: Hashes provided buffer using specified alogrithm.
 ```lua
 local string: result = crypto:hash(
   string: mode, --Hash mode to use (Refer the attached list above)
@@ -27,8 +27,28 @@ local string: result = crypto:hash(
 
 ---
 
+### ━ crypto:encode() (Shared)
+##### @Objective: Encodes provided buffer.
+```lua
+local string: result = crypto:encode(
+  string: buffer,
+)
+```
+
+---
+
+### ━ crypto:decode() (Shared)
+##### @Objective: Encodes provided buffer.
+```lua
+local string: result = crypto:decode(
+  string: buffer,
+)
+```
+
+---
+
 ### ━ crypto:encrypt() (Shared)
-##### @Objective: Encrypts buffer using specified alogrithm.
+##### @Objective: Encrypts provided buffer using specified alogrithm.
 ```lua
 local string: result, string: iv = crypto:encrypt(
   string: mode, --Encryption mode to use (Refer the attached list above)
@@ -40,7 +60,7 @@ local string: result, string: iv = crypto:encrypt(
 ---
 
 ### ━ crypto:decrypt() (Shared)
-##### @Objective: Decrypts buffer using specified alogrithm.
+##### @Objective: Decrypts provided buffer using specified alogrithm.
 > ##### ⚠️ Exact IV given by `crypto:encrypt()` must be provided for successful decryption.
 ```lua
 local string: result, string: iv = crypto:decrypt(
