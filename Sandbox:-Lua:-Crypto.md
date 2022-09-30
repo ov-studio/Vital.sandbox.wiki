@@ -4,18 +4,18 @@ Vital exposes custom crypto module to suit various sandboxing strategies since L
 
 ## ━ Hash Modes
 ```
-SHA1
-SHA224
-SHA256
-SHA384
-SHA512
+"SHA1"
+"SHA224"
+"SHA256"
+"SHA384"
+"SHA512"
 ```
 
 ## ━ Encryption Modes
 ```
-AES128  ━│  Key-Length: 16
-AES192  ━│  Key-Length: 24
-AES256  ━│  Key-Length: 32
+"AES128"  ━│  Key-Length: 16
+"AES192"  ━│  Key-Length: 24
+"AES256"  ━│  Key-Length: 32
 ```
 
 ## ━ APIs
