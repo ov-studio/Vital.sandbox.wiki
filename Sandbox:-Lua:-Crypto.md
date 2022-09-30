@@ -1,6 +1,6 @@
 ## ━ What's the Objective?
 
-Vital exposes custom crypto module (hashing & encrypting) to suit various sandboxing strategies since Lua provides none natively.
+Vital exposes custom crypto module (hashing, encrypting/decrypting, encoding/decoding) to suit various sandboxing strategies since Lua provides none natively.
 
 ## ━ Hash Modes
   - `SHA1`
