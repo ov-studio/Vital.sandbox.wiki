@@ -3,13 +3,11 @@
 Vital exposes custom crypto module to suit various sandboxing strategies since Lua provides none natively.
 
 ## ━ Hash Modes
-```
-"SHA1"
-"SHA224"
-"SHA256"
-"SHA384"
-"SHA512"
-```
+  - SHA1
+  - SHA224
+  - SHA256
+  - SHA384
+  - SHA512
 
 ## ━ Encryption Modes
 ```
