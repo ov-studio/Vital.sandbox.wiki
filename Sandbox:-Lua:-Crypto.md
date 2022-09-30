@@ -41,7 +41,7 @@ local string: result, string: iv = crypto:encrypt(
 
 ### ━ crypto:decrypt() (Shared)
 ##### @Objective: Decrypts buffer using specified alogrithm.
-> ##### ⚠️ Exact IV given by 'crypto:encrypt()' must be provided for decryption.
+> ##### ⚠️ Exact IV given by `crypto:encrypt()` must be provided for decryption.
 ```lua
 local string: result, string: iv = crypto:decrypt(
   string: mode, --Encryption mode to use (Refer the attached list above)
