@@ -31,7 +31,7 @@ local string: result = crypto:hash(
 ##### @Objective: Encodes provided buffer.
 ```lua
 local string: result = crypto:encode(
-  string: buffer,
+  string: buffer
 )
 ```
 
@@ -41,7 +41,7 @@ local string: result = crypto:encode(
 ##### @Objective: Decodes provided buffer.
 ```lua
 local string: result = crypto:decode(
-  string: buffer,
+  string: buffer
 )
 ```
 
