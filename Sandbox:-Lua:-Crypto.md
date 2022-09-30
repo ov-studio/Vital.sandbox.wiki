@@ -38,7 +38,7 @@ local string: result = crypto:encode(
 ---
 
 ### ━ crypto:decode() (Shared)
-##### @Objective: Encodes provided buffer.
+##### @Objective: Decodes provided buffer.
 ```lua
 local string: result = crypto:decode(
   string: buffer,
