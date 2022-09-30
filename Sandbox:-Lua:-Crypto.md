@@ -3,9 +3,9 @@
 Vital exposes custom crypto module to suit various sandboxing strategies since Lua provides none natively.
 
 ## ━ Algorithm Modes
-```yaml
-AES128 - Key Length (16)
-AES256 - Key Length (32)
+```
+AES128  ━│  Key-Length: 16
+AES256  ━│  Key-Length: 32
 ```
 
 ## ━ APIs
