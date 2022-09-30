@@ -2,6 +2,11 @@
 
 Vital exposes custom crypto module to suit various sandboxing strategies since Lua provides none natively.
 
+## ━ Algorithm Modes
+```yaml
+AES256
+```
+
 ## ━ APIs
 
 ### ━ crypto:sha1() (Shared)
@@ -58,7 +63,7 @@ local string: result = crypto:sha512(
 ##### @Objective: Encrypts buffer using specified alogrithm.
 ```lua
 local string: result, string: iv = crypto:encrypt(
-  string: mode,
+  string: mode, // Algorithm mode to use for encryption, Refer the attached list above ^
   string: buffer,
   string: key
 )
@@ -70,9 +75,9 @@ local string: result, string: iv = crypto:encrypt(
 ##### @Objective: Decrypts buffer using specified alogrithm.
 ```lua
 local string: result, string: iv = crypto:decrypt(
-  string: mode,
+  string: mode, // Algorithm mode to use for encryption, Refer the attached list above ^
   string: buffer,
   string: key,
-  string: iv
+  string: iv // Note: Correct IV given by 'crypto:encrypt()' must be provided. 
 )
 ```
