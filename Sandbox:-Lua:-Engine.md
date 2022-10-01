@@ -47,3 +47,26 @@ local bool: state = engine.unbindKey(
   function: exec
 )
 ```
+
+
+---
+
+### ━ engine.bindCommand() (Shared)
+##### @Objective: Binds specified handler to provided command.
+```lua
+local bool: state = engine.bindCommand(
+  string: command,
+  function: exec
+)
+```
+
+---
+
+### ━ engine.unbindCommand() (Shared)
+##### @Objective: Unbinds specified handler from provided command.
+```lua
+local bool: state = engine.unbindCommand(
+  string: command,
+  function: exec
+)
+```
