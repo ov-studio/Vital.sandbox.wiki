@@ -25,3 +25,25 @@ local int: result = engine.getApplicationTick()
 ```lua
 local int: result = engine.getClientTick()
 ```
+
+---
+
+### ━ engine.bindKey() (Shared)
+##### @Objective: Binds specified handler to provided key.
+```lua
+local bool: state = engine.bindKey(
+  string: key,
+  function: exec
+)
+```
+
+---
+
+### ━ engine.unbindKey() (Shared)
+##### @Objective: Unbinds specified handler from provided key.
+```lua
+local bool: state = engine.unbindKey(
+  string: key,
+  function: exec
+)
+```
