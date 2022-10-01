@@ -48,6 +48,15 @@ local bool: state = engine.unbindKey(
 )
 ```
 
+---
+
+### ━ engine.executeBindKey() (Shared)
+##### @Objective: Executes a bind key explicitly.
+```lua
+local bool: state = engine.executeBindKey(
+  string: key
+)
+```
 
 ---
 
@@ -68,5 +77,15 @@ local bool: state = engine.bindCommand(
 local bool: state = engine.unbindCommand(
   string: command,
   function: exec
+)
+```
+
+---
+
+### ━ engine.executeBindCommand() (Shared)
+##### @Objective: Executes a bind command explicitly.
+```lua
+local bool: state = engine.executeBindCommand(
+  string: command
 )
 ```
