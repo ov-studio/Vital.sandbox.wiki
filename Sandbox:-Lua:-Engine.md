@@ -17,3 +17,11 @@ local int: result = engine.getSystemTick()
 ```lua
 local int: result = engine.getApplicationTick()
 ```
+
+---
+
+### ━ engine.getClientTick() (Shared)
+##### @Objective: Retrieves client's tick.
+```lua
+local int: result = engine.getClientTick()
+```
