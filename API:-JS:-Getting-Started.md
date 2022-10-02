@@ -64,4 +64,4 @@ You can read about each modules in-detail by navigating under '**Sandbox - JS**`
 ## ━ How to find further C++ & Sandbox APIs?
 Kindly refer the sidebar 👉🏻 under **JS** section for further details that you prefer to dive into.
 
-For further native API reference refer: https://www.tutorialspoint.com/js/index.htm
+For further native API reference refer: https://www.w3schools.com/js
