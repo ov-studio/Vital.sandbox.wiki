@@ -18,11 +18,11 @@ void result = vm -> pushString(std::string& value);
 
 ---
 
-### ━ vm::pushNumber()
+### ━ vm::pushInt()
 ##### @Objective: Pushes provided `number` (integer) value to the `table` (located at topmost index of the stack).
 > ##### ℹ️ index[(#index + 1)] = value
 ```c++
-void result = vm -> pushNumber(int value);
+void result = vm -> pushInt(int value);
 ```
 
 ---
