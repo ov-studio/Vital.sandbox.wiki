@@ -55,7 +55,7 @@ Our abstraction layer supports creation/management of multiple vm's, custom erro
     ```
 
 ## ━ What Sandbox APIs does Vital provides natively?
-We've implemented our custom modules to highly upgrade lua internally. By default Lua's deprived of namespaces, classes, filesystem, crypto (hashing, encoding/decoding, encrypting/decrypting) etc features; We integrate and provide them out of the box for you.
+We've implemented our custom modules to highly upgrade lua internally. By default Lua's deprived of threader, namespaces, classes, filesystem, crypto (hashing, encoding/decoding, encrypting/decrypting) etc features; We integrate and provide them out of the box for you.
 
 Although its not just limited to that, we've extended and improved existing modules to have more appropriate sandboxing features from engine perspective, such as `quaternion`, `matrix` libraries etc under `math` module. All of the modules that we've implemented are completely from scratch and performance oriented.
 
