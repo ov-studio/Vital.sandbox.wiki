@@ -8,9 +8,19 @@ Our abstraction layer supports creation/management of multiple vm's, custom erro
 
 ## ━ How to get started?
 
-Good question, head over to [**Binding**](https://github.com/ov-studio/Vital.sandbox/wiki/API:-Lua:-Binding) and attach an error handler as per requirements. For example:
+1. Attach an error handler as per requirements as mentioned in [**Binding**](https://github.com/ov-studio/Vital.sandbox/wiki/API:-Lua:-Binding). For example:
 ```c++
 Vital::Lua::API::onErrorHandle([](std::string& err) -> void {
     std::cout << "\nError" << err;
+});
+```
+2. Bind your C++ functions that you prefer to expose to Lua as mentioned in [**Binding**](https://github.com/ov-studio/Vital.sandbox/wiki/API:-Lua:-Binding). For example:
+```c++
+bind("engine", "getSystemTick", [](vital_ref* ref) -> int {
+    auto vm = fetchVM(ref);
+    std::string name = vm -> getString(-1) // Get the topmost, i.e, string from the vm's stack
+    std::string result = "Hello " + name; // Create a result "Hello <name>"
+    vm -> setString(result); // Push the result to vm's stack
+    return 1; // Number of values to return as result to the caller, in this case its just 1 value 'result'
 });
 ```
