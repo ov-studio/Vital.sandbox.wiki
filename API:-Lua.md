@@ -45,3 +45,11 @@ bool result = vm -> isString(int index);
 ```c++
 bool result = vm -> isNumber(int index);
 ```
+
+---
+
+### ━ vm::isTable()
+##### @Objective: Verifies whether the specified index of stack contains a `table` value.
+```c++
+bool result = vm -> isTable(int index);
+```
