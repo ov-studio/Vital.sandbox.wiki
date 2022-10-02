@@ -17,7 +17,7 @@ bool result = Vital::Lua::API::error(std::string& error);
 ---
 
 ### ━ Vital::Lua::API::bind()
-##### @Objective: Binds a C++ function to the Lua vm.
+##### @Objective: Binds a C++ function to Lua vms.
 ```c++
 bool result = Vital::Lua::API::bind(std::string parent, std::string name, vital_exec exec);
 ```
@@ -25,7 +25,7 @@ bool result = Vital::Lua::API::bind(std::string parent, std::string name, vital_
 ---
 
 ### ━ Vital::Lua::API::unbind()
-##### @Objective: Unbinds bound C++ function from the Lua vm.
+##### @Objective: Unbinds bound C++ function from Lua vms.
 ```c++
 bool result = Vital::Lua::API::unbind(std::string parent, std::string name, vital_exec exec);
 ```
