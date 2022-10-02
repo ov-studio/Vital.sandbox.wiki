@@ -2,6 +2,7 @@
   - **━ Lua**
     - [API](https://github.com/ov-studio/Vital.sandbox/wiki/API:-Lua)
       - [Checker](https://github.com/ov-studio/Vital.sandbox/wiki/API:-Lua:-Checker)
+      - [Setter](https://github.com/ov-studio/Vital.sandbox/wiki/API:-Lua:-Setter)
   - **━ JS**
 
 ### ━ Sandboxes
