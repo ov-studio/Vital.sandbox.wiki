@@ -1,0 +1,52 @@
+## ━ APIs
+
+### ━ Vital::JS::create()
+##### @Objective: Creates a new VM.
+```c++
+vital_vm* vm = new Vital::JS::create();
+```
+
+---
+
+### ━ Vital::JS::fetchVM()
+##### @Objective: Retrieves vm by its state's reference.
+```c++
+vital_vm* vm = Vital::JS::fetchVM(vital_ref* vm);
+```
+
+## ━ Methods
+
+- [**Checker**](https://github.com/ov-studio/Vital.sandbox/wiki/API:-JS:-Checker)
+- [**Setter**](https://github.com/ov-studio/Vital.sandbox/wiki/API:-JS:-Setter)
+- [**Getter**](https://github.com/ov-studio/Vital.sandbox/wiki/API:-JS:-Getter)
+- [**Pusher**](https://github.com/ov-studio/Vital.sandbox/wiki/API:-JS:-Pusher)
+
+### ━ vm::destroy()
+##### @Objective: Destroys targetted vm.
+```c++
+bool result = vm -> destroy();
+```
+
+---
+
+### ━ vm::pop()
+##### @Objective: Pops specified number of values from top of the stack.
+```c++
+bool result = vm -> pop(int count = 1);
+```
+
+---
+
+### ━ vm::loadString()
+##### @Objective: Runs specified buffer on the vm.
+```c++
+bool result = vm -> loadString(std::string& buffer);
+```
+
+---
+
+### ━ vm::throwError()
+##### @Objective: Throws a error with call stack details.
+```c++
+bool result = vm -> throwError(std::string& error);
+```
