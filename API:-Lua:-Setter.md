@@ -7,3 +7,19 @@
 ```c++
 void result = vm -> setGlobal(std::string index);
 ```
+
+---
+
+### ━ vm::setNil()
+##### @Objective: Pushes `nil` value at the top of the stack.
+```c++
+void result = vm -> setNil();
+```
+
+---
+
+### ━ vm::setBool()
+##### @Objective: Pushes `bool` value at the top of the stack.
+```c++
+void result = vm -> setBool(bool value);
+```
