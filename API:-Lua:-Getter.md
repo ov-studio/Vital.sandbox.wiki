@@ -98,8 +98,8 @@ void result = vm -> getUserData(int index = 1);
 
 ---
 
-### ━ vm::setFunction()
-##### @Objective: Pushes provided `function` at the top of the stack.
+### ━ vm::getLength()
+##### @Objective: Retrieves length of value at stack's specified index.
 ```c++
-void result = vm -> setFunction(vital_exec& value);
+void result = vm -> getLength(int index = 1);
 ```
