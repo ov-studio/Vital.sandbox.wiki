@@ -8,7 +8,7 @@ Our abstraction layer supports creation/management of multiple vm's, custom erro
 
 ## ━ How to get started?
 
-1. Attach an error handler as per requirements as mentioned in [**Binding**](https://github.com/ov-studio/Vital.sandbox/wiki/API:-Lua:-Binding).
+1. Attach an error handler as per requirements as per [**Binding**](https://github.com/ov-studio/Vital.sandbox/wiki/API:-Lua:-Binding).
 
     For example an error handler that prints the outputs to console would look something similar:
     ```c++
@@ -16,7 +16,7 @@ Our abstraction layer supports creation/management of multiple vm's, custom erro
         std::cout << "\nError" << err;
     });
     ```
-2. Bind your C++ functions that you prefer to expose to Lua as mentioned in [**Binding**](https://github.com/ov-studio/Vital.sandbox/wiki/API:-Lua:-Binding).
+2. Bind your C++ functions that you prefer to expose to Lua as per [**Binding**](https://github.com/ov-studio/Vital.sandbox/wiki/API:-Lua:-Binding).
     For example:
     ```lua
     local result = 
