@@ -58,7 +58,7 @@ double result = vm -> getDouble(int index);
 ---
 
 ### ━ vm::getTable()
-##### @Objective: Pops topmost value as index and retrieves its value from `table` located at specified index.
+##### @Objective: Pops topmost value as index, retrieves its value from `table` located at specified index and pushes it at the top of the stack.
 > ##### ℹ️ index[(topmost value, i.e value at stack index -1)]
 ```c++
 void result = vm -> getTable(int index);
@@ -66,14 +66,14 @@ void result = vm -> getTable(int index);
 
 ---
 
-### ━ vm::setTableField()
-##### @Objective: Pops topmost value and appends to `table` located at specified index with provided table index.
-> ##### ℹ️ index[value] = (topmost value, i.e value at stack index -1)
+### ━ vm::getTableField()
+##### @Objective: Retrieves value from `table` located at specified index with provided index value and pushes it at the top of the stack.
+> ##### ℹ️ index[value]
 ```c++
-void result = vm -> setTableField(int value, int index = 1);
+void result = vm -> getTableField(int value, int index = 1);
 ```
 ```c++
-void result = vm -> setTableField(std::string value, int index = 1);
+void result = vm -> getTableField(std::string value, int index = 1);
 ```
 
 ---
