@@ -119,3 +119,11 @@ void result = vm -> createUserData(void* value);
 ```c++
 void result = vm -> setUserData(void* value);
 ```
+
+---
+
+### ━ vm::setFunction()
+##### @Objective: Pushes provided `function` at the top of the stack.
+```c++
+void result = vm -> setFunction(vital_exec& value);
+```
