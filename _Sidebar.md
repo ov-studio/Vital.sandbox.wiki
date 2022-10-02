@@ -1,12 +1,12 @@
 ### ━ APIs:
   - **━ Lua**
     - [Binding](https://github.com/ov-studio/Vital.sandbox/wiki/API:-Lua:-Binding)
-    - [API](https://github.com/ov-studio/Vital.sandbox/wiki/API:-Lua)
-      - [Checker](https://github.com/ov-studio/Vital.sandbox/wiki/API:-Lua:-Checker)
-      - [Setter](https://github.com/ov-studio/Vital.sandbox/wiki/API:-Lua:-Setter)
-      - [Getter](https://github.com/ov-studio/Vital.sandbox/wiki/API:-Lua:-Getter)
-      - [Pusher](https://github.com/ov-studio/Vital.sandbox/wiki/API:-Lua:-Pusher)
-      - [Registerer](https://github.com/ov-studio/Vital.sandbox/wiki/API:-Lua:-Registerer)
+    - [API](https://github.com/ov-studio/Vital.sandbox/wiki/API:-Lua:-VM)
+      - [Checker](https://github.com/ov-studio/Vital.sandbox/wiki/API:-Lua:-VM:-Checker)
+      - [Setter](https://github.com/ov-studio/Vital.sandbox/wiki/API:-Lua:-VM:-Setter)
+      - [Getter](https://github.com/ov-studio/Vital.sandbox/wiki/API:-Lua:-VM:-Getter)
+      - [Pusher](https://github.com/ov-studio/Vital.sandbox/wiki/API:-Lua:-VM:-Pusher)
+      - [Registerer](https://github.com/ov-studio/Vital.sandbox/wiki/API:-Lua:-VM:-Registerer)
   - **━ JS**
 
 ### ━ Sandboxes
