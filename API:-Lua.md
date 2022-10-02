@@ -16,10 +16,10 @@ vital_vm* vm = new Vital::Lua::create();
 
 ## ━ Methods
 
-### ━ vm::isNil()
-##### @Objective: Verifies whether vm's specified stack index contains a `nil` value.
+### ━ vm::destroy()
+##### @Objective: Destroys targetted vm.
 ```c++
-bool result = vm -> isNil(int index);
+bool result = vm -> destroy();
 ```
 
 ---
