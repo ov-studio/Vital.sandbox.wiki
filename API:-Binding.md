@@ -24,7 +24,7 @@ bool result = Vital::Lua::API::bind(std::string parent, std::string name, vital_
 
 ---
 
-### ━ Vital::Lua::API::bind()
+### ━ Vital::Lua::API::unbind()
 ##### @Objective: Unbinds bound C++ function from the Lua vm.
 ```c++
 bool result = Vital::Lua::API::unbind(std::string parent, std::string name, vital_exec exec);
