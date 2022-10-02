@@ -1,7 +1,7 @@
 ## ━ APIs
 
 ### ━ Vital::Lua::API::onErrorHandle()
-##### @Objective: Attaches a error handler.
+##### @Objective: Attaches an error handler.
 ```c++
 bool result = Vital::Lua::API::onErrorHandle(std::function<void(std::string&)> exec);
 ```
