@@ -2,8 +2,7 @@
 
 ### ━ vm::setGlobal()
 ##### @Objective: Pops the topmost value and assigns it to global object's specified index.
-> ##### ℹ️ `_G[index] = value` [value - topmost value(i.e, value at index `-1`)].
-
+> ##### ℹ️ _G[index] = (topmost value, i.e value at stack index -1).
 ```c++
 void result = vm -> setGlobal(std::string index);
 ```
@@ -60,6 +59,7 @@ void result = vm -> setDouble(double value);
 
 ### ━ vm::createTable()
 ##### @Objective: Pushes a new empty `table` value at the top of the stack.
+> ##### ℹ️ index[(second topmost value, i.e value at stack index -2)] = (topmost value, i.e value at stack index -1).
 ```c++
 void result = vm -> createTable();
 ```
@@ -68,7 +68,7 @@ void result = vm -> createTable();
 
 ### ━ vm::setTable()
 ##### @Objective: Pops topmost and second topmost values and appends to `table` located at specified index.
-> ##### ℹ️ index[(second topmost value, i.e value at index -2)] = (topmost value, i.e value at index -1).
+> ##### ℹ️ index[(second topmost value, i.e value at stack index -2)] = (topmost value, i.e value at stack index -1).
 ```c++
 void result = vm -> setTable(int index = 1);
 ```
@@ -77,7 +77,7 @@ void result = vm -> setTable(int index = 1);
 
 ### ━ vm::setTableField()
 ##### @Objective: Pops topmost value and appends to `table` located at specified index with provided table index.
-> ##### ℹ️ index[value] = (topmost value, i.e value at index -1).
+> ##### ℹ️ index[value] = (topmost value, i.e value at stack index -1).
 ```c++
 void result = vm -> setTableField(int value, int index = 1);
 ```
