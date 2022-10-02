@@ -51,3 +51,7 @@ void result = vm -> registerDouble(std::string index, double value);
 ```c++
 void result = vm -> registerFunction(std::string index, vital_exec& exec);
 ```
+> ##### ℹ️ Appends instead to parent (global `table` matching the provided parent name) unlike the above.
+```c++
+void result = vm -> registerFunction(std::string index, vital_exec& exec, std::string parent);
+```
