@@ -17,7 +17,31 @@ vital_vm* vm = new Vital::Lua::create();
 ## ━ Methods
 
 ### ━ vm::isNil()
-##### @Objective: Verifies whether the specified index of stack is a `nil` value.
+##### @Objective: Verifies whether the specified index of stack contains a `nil` value.
 ```c++
 bool result = vm -> isNil(int index);
+```
+
+---
+
+### ━ vm::isBool()
+##### @Objective: Verifies whether the specified index of stack contains a `boolean` value.
+```c++
+bool result = vm -> isBool(int index);
+```
+
+---
+
+### ━ vm::isString()
+##### @Objective: Verifies whether the specified index of stack contains a `string` value.
+```c++
+bool result = vm -> isString(int index);
+```
+
+---
+
+### ━ vm::isNumber()
+##### @Objective: Verifies whether the specified index of stack contains a `number` value.
+```c++
+bool result = vm -> isNumber(int index);
 ```
