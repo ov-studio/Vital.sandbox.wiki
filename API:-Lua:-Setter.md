@@ -103,3 +103,11 @@ void result = vm -> setMetaTable(int index);
 ```c++
 void result = vm -> setMetaTable(std::string index);
 ```
+
+---
+
+### ━ vm::createUserData()
+##### @Objective: Pushes a new `userdata` at the top of the stack and points it specified pointer.
+```c++
+void result = vm -> createUserData(void* value);
+```
