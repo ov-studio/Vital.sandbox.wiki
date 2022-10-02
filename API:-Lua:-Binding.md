@@ -1,4 +1,4 @@
-## ━ Bindings
+## ━ APIs
 
 ### ━ Vital::Lua::API::onErrorHandle()
 ##### @Objective: Attaches a error handler.
