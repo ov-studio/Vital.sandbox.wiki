@@ -17,7 +17,7 @@ vital_vm* vm = new Vital::Lua::create();
 ## ━ Methods
 
 ### ━ vm::isNil()
-##### @Objective: Verifies whether the specified index of stack contains a `nil` value.
+##### @Objective: Verifies whether vm's specified stack index contains a `nil` value.
 ```c++
 bool result = vm -> isNil(int index);
 ```
@@ -25,7 +25,7 @@ bool result = vm -> isNil(int index);
 ---
 
 ### ━ vm::isBool()
-##### @Objective: Verifies whether the specified index of stack contains a `boolean` value.
+##### @Objective: Verifies whether vm's specified stack index contains a `boolean` value.
 ```c++
 bool result = vm -> isBool(int index);
 ```
@@ -33,7 +33,7 @@ bool result = vm -> isBool(int index);
 ---
 
 ### ━ vm::isString()
-##### @Objective: Verifies whether the specified index of stack contains a `string` value.
+##### @Objective: Verifies whether vm's specified stack index contains a `string` value.
 ```c++
 bool result = vm -> isString(int index);
 ```
@@ -41,7 +41,7 @@ bool result = vm -> isString(int index);
 ---
 
 ### ━ vm::isNumber()
-##### @Objective: Verifies whether the specified index of stack contains a `number` value.
+##### @Objective: Verifies whether vm's specified stack index contains a `number` value.
 ```c++
 bool result = vm -> isNumber(int index);
 ```
@@ -49,7 +49,7 @@ bool result = vm -> isNumber(int index);
 ---
 
 ### ━ vm::isTable()
-##### @Objective: Verifies whether the specified index of stack contains a `table` value.
+##### @Objective: Verifies whether vm's specified stack index contains a `table` value.
 ```c++
 bool result = vm -> isTable(int index);
 ```
@@ -57,7 +57,7 @@ bool result = vm -> isTable(int index);
 ---
 
 ### ━ vm::isThread()
-##### @Objective: Verifies whether the specified index of stack contains a `thread` value.
+##### @Objective: Verifies whether vm's specified stack index contains a `thread` value.
 ```c++
 bool result = vm -> isThread(int index);
 ```
@@ -65,7 +65,7 @@ bool result = vm -> isThread(int index);
 ---
 
 ### ━ vm::isUserData()
-##### @Objective: Verifies whether the specified index of stack contains a `userdata` value.
+##### @Objective: Verifies whether vm's specified stack index contains a `userdata` value.
 ```c++
 bool result = vm -> isUserData(int index);
 ```
@@ -73,7 +73,7 @@ bool result = vm -> isUserData(int index);
 ---
 
 ### ━ vm::isFunction()
-##### @Objective: Verifies whether the specified index of stack contains a `function` value.
+##### @Objective: Verifies whether vm's specified stack index contains a `function` value.
 ```c++
 bool result = vm -> isFunction(int index);
 ```
