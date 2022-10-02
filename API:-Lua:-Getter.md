@@ -20,7 +20,7 @@ void result = vm -> getGlobal(std::string index);
 ### ━ vm::getBool()
 ##### @Objective: Retrieves `bool` value from stack's specified index.
 ```c++
-bool result = vm -> getBool(int index);
+bool result = vm -> getBool(int index = 1);
 ```
 
 ---
@@ -28,7 +28,7 @@ bool result = vm -> getBool(int index);
 ### ━ vm::getString()
 ##### @Objective: Retrieves `string` value from stack's specified index.
 ```c++
-std::string result = vm -> getString(int index);
+std::string result = vm -> getString(int index = 1);
 ```
 
 ---
@@ -36,7 +36,7 @@ std::string result = vm -> getString(int index);
 ### ━ vm::getInt()
 ##### @Objective: Retrieves `number` (integer) value from stack's specified index.
 ```c++
-int result = vm -> getInt(int index);
+int result = vm -> getInt(int index = 1);
 ```
 
 ---
@@ -44,7 +44,7 @@ int result = vm -> getInt(int index);
 ### ━ vm::getFloat()
 ##### @Objective: Retrieves `number` (float) value from stack's specified index.
 ```c++
-float result = vm -> getFloat(int index);
+float result = vm -> getFloat(int index = 1);
 ```
 
 ---
@@ -52,7 +52,7 @@ float result = vm -> getFloat(int index);
 ### ━ vm::getDouble()
 ##### @Objective: Retrieves `number` (double) value from stack's specified index.
 ```c++
-double result = vm -> getDouble(int index);
+double result = vm -> getDouble(int index = 1);
 ```
 
 ---
@@ -61,7 +61,7 @@ double result = vm -> getDouble(int index);
 ##### @Objective: Pops topmost value as index of `table` (located at specified index) and pushes its value at the top of the stack.
 > ##### ℹ️ index[(topmost value, i.e value at stack index -1)]
 ```c++
-void result = vm -> getTable(int index);
+void result = vm -> getTable(int index = 1);
 ```
 
 ---
@@ -82,7 +82,7 @@ void result = vm -> getTableField(std::string value, int index = 1);
 ##### @Objective: Pushes the `metatable` of value (located at specified index) at the top of the stack.
 > ##### ℹ️ index.metatable
 ```c++
-void result = vm -> getMetaTable(int index);
+void result = vm -> getMetaTable(int index = 1);
 ```
 ```c++
 void result = vm -> getMetaTable(std::string index);
@@ -93,7 +93,7 @@ void result = vm -> getMetaTable(std::string index);
 ### ━ vm::getUserData()
 ##### @Objective: Retrieves `userdata` value from stack's specified index.
 ```c++
-void result = vm -> getUserData(int index);
+void result = vm -> getUserData(int index = 1);
 ```
 
 ---
