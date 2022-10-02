@@ -53,5 +53,6 @@ Our abstraction layer supports creation/management of multiple vm's, custom erro
     Hello Tron
     Hello Mario
     ```
-## ━ How to find C++ & VM APis?
 
+## ━ How to find further C++ & Sandbox APis?
+Kindly refer the sidebar 👉🏻 under **Lua** section for further details that you prefer to dive into.
