@@ -6,8 +6,9 @@
 
 ## ━ Sandboxes:
 - **Lua**:
-  - [APIs](https://github.com/ov-studio/Vital.sandbox/wiki/API:-Lua)
+  - [Binding](https://github.com/ov-studio/Vital.sandbox/wiki/API:-Binding)
+  - [API](https://github.com/ov-studio/Vital.sandbox/wiki/API:-Lua)
   - [Usage](https://github.com/ov-studio/Vital.sandbox/wiki/Sandbox:-Lua)
 - **JS**:
-  - [APIs](https://github.com/ov-studio/Vital.sandbox/wiki/API:-JS)
+  - [API](https://github.com/ov-studio/Vital.sandbox/wiki/API:-JS)
   - [Usage](https://github.com/ov-studio/Vital.sandbox/wiki/Sandbox:-JS)
