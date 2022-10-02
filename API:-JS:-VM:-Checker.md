@@ -32,10 +32,18 @@ bool result = vm -> isNumber(int index);
 
 ---
 
-### ━ vm::isTable()
-##### @Objective: Verifies whether vm's specified stack index contains a `table` value.
+### ━ vm::isArray()
+##### @Objective: Verifies whether vm's specified stack index contains an `array` value.
 ```c++
-bool result = vm -> isTable(int index);
+bool result = vm -> isArray(int index);
+```
+
+---
+
+### ━ vm::isObject()
+##### @Objective: Verifies whether vm's specified stack index contains an `object` value.
+```c++
+bool result = vm -> isObject(int index);
 ```
 
 ---
