@@ -40,7 +40,7 @@ void result = vm -> pushFloat(float value);
 ##### @Objective: Pushes provided `number` (double) value to the `table` (located at topmost index of the stack).
 > ##### ℹ️ index[(#index + 1)] = value
 ```c++
-void result = vm -> pushDouble(int value);
+void result = vm -> pushDouble(double value);
 ```
 
 ---
