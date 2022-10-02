@@ -94,26 +94,6 @@ void result = vm -> setTableField(std::string value, int index = 1);
 
 ---
 
-### ━ vm::createMetaTable()
-##### @Objective: Pushes a new empty `metatable` at the top of the stack.
-```c++
-void result = vm -> createMetaTable(std::string value);
-```
-
----
-
-### ━ vm::setMetaTable()
-##### @Objective: Pops the topmost value (`table`) and assigns it as new `metatable` to the value (located at specified index).
-> ##### ℹ️ index.metatable = (topmost value, i.e value at stack index -1)
-```c++
-void result = vm -> setMetaTable(int index = 1);
-```
-```c++
-void result = vm -> setMetaTable(std::string index);
-```
-
----
-
 ### ━ vm::createUserData()
 ##### @Objective: Pushes a new `userdata` at the top of the stack and points it to specified pointer.
 ```c++
