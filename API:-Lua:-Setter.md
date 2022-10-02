@@ -75,7 +75,7 @@ void result = vm -> setTable(int index = 1);
 ---
 
 ### ━ vm::setTableField()
-##### @Objective: Pops topmost value and appends to `table` located at specified index with provided table index.
+##### @Objective: Pops topmost value and appends to `table` located at specified index with provided index value.
 > ##### ℹ️ index[value] = (topmost value, i.e value at stack index -1)
 ```c++
 void result = vm -> setTableField(int value, int index = 1);
