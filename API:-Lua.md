@@ -8,7 +8,7 @@ Our abstraction layer supports creation/management of multiple vm's, custom erro
 
 ## ━ APIs
 
-### ━ Vital::Lua::create() (Shared)
+### ━ Vital::Lua::create()
 ##### @Objective: Creates a new VM.
 ```c++
 vital_vm* vm = new Vital::Lua::create()
