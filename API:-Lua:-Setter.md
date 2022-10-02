@@ -18,7 +18,7 @@ void result = vm -> setNil();
 ---
 
 ### ━ vm::setBool()
-##### @Objective: Pushes `bool` value at the top of the stack.
+##### @Objective: Pushes provided `bool` value at the top of the stack.
 ```c++
 void result = vm -> setBool(bool value);
 ```
@@ -26,7 +26,7 @@ void result = vm -> setBool(bool value);
 ---
 
 ### ━ vm::setString()
-##### @Objective: Pushes `string` value at the top of the stack.
+##### @Objective: Pushes provided `string` value at the top of the stack.
 ```c++
 void result = vm -> setString(std::string& value);
 ```
@@ -34,7 +34,7 @@ void result = vm -> setString(std::string& value);
 ---
 
 ### ━ vm::setInt()
-##### @Objective: Pushes `number` (integer) value at the top of the stack.
+##### @Objective: Pushes provided `number` (integer) value at the top of the stack.
 ```c++
 void result = vm -> setInt(int value);
 ```
@@ -42,7 +42,7 @@ void result = vm -> setInt(int value);
 ---
 
 ### ━ vm::setFloat()
-##### @Objective: Pushes `number` (float) value at the top of the stack.
+##### @Objective: Pushes provided `number` (float) value at the top of the stack.
 ```c++
 void result = vm -> setFloat(float value);
 ```
@@ -50,7 +50,7 @@ void result = vm -> setFloat(float value);
 ---
 
 ### ━ vm::setDouble()
-##### @Objective: Pushes `number` (double) value at the top of the stack.
+##### @Objective: Pushes provided `number` (double) value at the top of the stack.
 ```c++
 void result = vm -> setDouble(double value);
 ```
@@ -110,4 +110,12 @@ void result = vm -> setMetaTable(std::string index);
 ##### @Objective: Pushes a new `userdata` at the top of the stack and points it to specified pointer.
 ```c++
 void result = vm -> createUserData(void* value);
+```
+
+---
+
+### ━ vm::setUserData()
+##### @Objective: Pushes provided `userdata` at the top of the stack.
+```c++
+void result = vm -> setUserData(void* value);
 ```
