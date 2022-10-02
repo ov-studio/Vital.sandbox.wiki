@@ -20,14 +20,8 @@ Our abstraction layer supports creation/management of multiple vm's, custom erro
     
     For example a Lua function called `greetMe` that greets by accepting name as parameter would look something similar:
     ```lua
-    local result = greetMe("Aviril")
-    print(result) --"Hello Aviril"
-    local result = greetMe("Аниса")
-    print(result) --"Hello Аниса"
-    local result = greetMe("Tron")
-    print(result) --"Hello Tron"
-    local result = greetMe("Mario")
-    print(result) --"Hello Mario"
+    local result = greetMe("World")
+    print(result) --"Hello World"
     ```
     ```c++
     bind("__G", "greetMe", [](vital_ref* ref) -> int {
