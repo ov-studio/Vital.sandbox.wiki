@@ -67,7 +67,7 @@ void result = vm -> getTable(int index);
 ---
 
 ### ━ vm::getTableField()
-##### @Objective: Pushes value of `table` (located at specified index) at provided index value and pushes it at the top of the stack.
+##### @Objective: Retrieves value of `table` (located at specified index) from provided index and pushes it at the top of the stack.
 > ##### ℹ️ index[value]
 ```c++
 void result = vm -> getTableField(int value, int index = 1);
@@ -87,7 +87,7 @@ void result = vm -> createMetaTable(std::string value);
 ---
 
 ### ━ vm::setMetaTable()
-##### @Objective: Pops the topmost value(`table`) and assigns it as new `metatable` to the value located at specified index.
+##### @Objective: Pops the topmost value(`table`) and assigns it as new `metatable` to the value (located at specified index).
 > ##### ℹ️ index.metatable = (topmost value, i.e value at stack index -1)
 ```c++
 void result = vm -> setMetaTable(int index);
