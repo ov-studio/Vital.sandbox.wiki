@@ -2,7 +2,7 @@
 
 ### ━ vm::setGlobal()
 ##### @Objective: Pops the topmost value and assigns it to global object's specified index.
-> ##### ℹ️ `_G[index] = value` [value - topmost value(i.e, value at index -1)].
+> ##### ℹ️ `_G[index] = value` [value - topmost value(i.e, value at index `-1`)].
 
 ```c++
 void result = vm -> setGlobal(std::string index);
@@ -62,4 +62,13 @@ void result = vm -> setDouble(double value);
 ##### @Objective: Pushes a new empty `table` value at the top of the stack.
 ```c++
 void result = vm -> createTable();
+```
+
+---
+
+### ━ vm::setTable()
+##### @Objective: Pops topmost and second topmost values and appends to `table` located at specified index.
+> ##### ℹ️ `table[index] = value` [value - topmost value(i.e, value at index `-1`), index - second topmost value(i.e, value at index `-2`)].
+```c++
+void result = vm -> setTable(int index = 1);
 ```
