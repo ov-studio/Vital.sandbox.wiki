@@ -20,8 +20,6 @@ vital_vm* vm = new Vital::Lua::create();
 - [**Getter**](https://github.com/ov-studio/Vital.sandbox/wiki/API:-Lua:-Getter)
 - [**Setter**](https://github.com/ov-studio/Vital.sandbox/wiki/API:-Lua:-Setter)
 
----
-
 ### ━ vm::destroy()
 ##### @Objective: Destroys targetted vm.
 ```c++
