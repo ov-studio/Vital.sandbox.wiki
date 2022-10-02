@@ -10,7 +10,7 @@ int result = vm -> getArgCount();
 
 ### ━ vm::getGlobal()
 ##### @Objective: Pushes value of global object's specified index at the top of the stack.
-> ##### ℹ️ _G[index].
+> ##### ℹ️ _G[index]
 ```c++
 void result = vm -> getGlobal(std::string index);
 ```
