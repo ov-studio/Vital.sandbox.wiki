@@ -17,9 +17,16 @@ Our abstraction layer supports creation/management of multiple vm's, custom erro
     });
     ```
 2. Bind your C++ functions that you prefer to expose to Lua as per [**Binding**](https://github.com/ov-studio/Vital.sandbox/wiki/API:-Lua:-Binding).
-    For example:
+    For example a Lua function called `greetMe` that greets by accepting name as parameter would look something similar:
     ```lua
-    local result = 
+    local result = greetMe("Aviril")
+    print(result) --"Hello Aviril"
+    local result = greetMe("Аниса")
+    print(result) --"Hello Аниса"
+    local result = greetMe("Tron")
+    print(result) --"Hello Tron"
+    local result = greetMe("Mario")
+    print(result) --"Hello Mario"
     ```
     ```c++
     bind("__G", "greetMe", [](vital_ref* ref) -> int {
