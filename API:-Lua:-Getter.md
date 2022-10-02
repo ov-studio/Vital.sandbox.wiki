@@ -58,7 +58,7 @@ double result = vm -> getDouble(int index);
 ---
 
 ### ━ vm::getTable()
-##### @Objective: Pops topmost value as index, retrieves its value from `table` located at specified index and pushes it at the top of the stack.
+##### @Objective: Pops topmost value as index of `table` (located at specified index) and pushes its value at the top of the stack.
 > ##### ℹ️ index[(topmost value, i.e value at stack index -1)]
 ```c++
 void result = vm -> getTable(int index);
