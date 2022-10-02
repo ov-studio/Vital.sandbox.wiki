@@ -14,6 +14,14 @@ Our abstraction layer supports creation/management of multiple vm's, custom erro
 vital_vm* vm = new Vital::Lua::create();
 ```
 
+---
+
+### ━ Vital::Lua::fetchVM()
+##### @Objective: Retrieves vm by its state's reference.
+```c++
+vital_vm* vm = Vital::Lua::fetchVM(vital_ref* vm);
+```
+
 ## ━ Methods
 
 - [**Checker**](https://github.com/ov-studio/Vital.sandbox/wiki/API:-Lua:-Checker)
