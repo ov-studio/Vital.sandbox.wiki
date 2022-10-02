@@ -1,5 +1,13 @@
 ## ━ Methods
 
+### ━ vm::getArgCount()
+##### @Objective: Retrieves argument count (number of elements inside the stack).
+```c++
+int result = vm -> getArgCount();
+```
+
+---
+
 ### ━ vm::getGlobal()
 ##### @Objective: Pushes value of global object's specified index at the top of the stack.
 > ##### ℹ️ _G[index].
