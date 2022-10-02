@@ -96,6 +96,7 @@ void result = vm -> createMetaTable(std::string value);
 
 ### ━ vm::setMetaTable()
 ##### @Objective: Pushes a new empty `metatable` at the top of the stack.
+##### @Objective: Pops the topmost value(`table`) and assigns it as new `metatable` to the value located at specified index.
 ```c++
 void result = vm -> setMetaTable(std::string value);
 ```
