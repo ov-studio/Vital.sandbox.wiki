@@ -8,7 +8,7 @@ Our abstraction layer supports creation/management of multiple vm's, custom erro
 
 ## ━ How to get started?
 
-1. Attach an error handler as per requirements as per [**Binding**](https://github.com/ov-studio/Vital.sandbox/wiki/API:-Lua:-Binding).
+1. Attach an error handler as per requirements as per [**binding**](https://github.com/ov-studio/Vital.sandbox/wiki/API:-Lua:-Binding).
 
     For example an error handler that prints the outputs to console would look something similar:
     ```c++
@@ -16,7 +16,7 @@ Our abstraction layer supports creation/management of multiple vm's, custom erro
         std::cout << "\nError" << err;
     });
     ```
-2. Bind your C++ functions that you prefer to expose to Lua as per [**Binding**](https://github.com/ov-studio/Vital.sandbox/wiki/API:-Lua:-Binding).
+2. Bind your C++ functions that you prefer to expose to Lua as per [**binding**](https://github.com/ov-studio/Vital.sandbox/wiki/API:-Lua:-Binding).
     
     For example a Lua function called `greetMe` that greets by accepting name as parameter would look something similar:
     ```lua
@@ -37,4 +37,23 @@ Our abstraction layer supports creation/management of multiple vm's, custom erro
         vm -> setString(result); // Push the result to vm's stack
         return 1; // Number of values to return as result to the caller, in this case its just 1 value 'result'
     });
+    ```
+3. Since we've got error handler and our bindings ready, its time to boot them as indicated below:
+    ```c++
+    Vital::Lua::API::boot(); // Boots the bindings and custom libraries provided by Vital
+    ```
+4. Hurray! Its finally time to create a VM and test our application:
+    ```c++
+    auto testVM = new Vital::Lua::create();
+    std::string testString = R"(
+        local result = greetMe("Aviril")
+        print(result) --"Hello Aviril"
+        local result = greetMe("Аниса")
+        print(result) --"Hello Аниса"
+        local result = greetMe("Tron")
+        print(result) --"Hello Tron"
+        local result = greetMe("Mario")
+        print(result) --"Hello Mario"
+    )";
+    testVM -> loadString(testString); // Executes our string on the vm
     ```
