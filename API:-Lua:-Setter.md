@@ -2,7 +2,7 @@
 
 ### ━ vm::setGlobal()
 ##### @Objective: Pops the topmost value and assigns it to global object's specified index.
-> ##### ℹ️ _G[index] = (topmost value, i.e value at stack index -1).
+> ##### ℹ️ _G[index] = (topmost value, i.e value at stack index -1)
 ```c++
 void result = vm -> setGlobal(std::string index);
 ```
