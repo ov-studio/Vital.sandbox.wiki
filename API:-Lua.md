@@ -7,3 +7,9 @@ Looking to embed `lua` in your game project? game engine? sandbox (multiple lua 
 Our abstraction layer supports creation/management of multiple vm's, custom error handling, dynamic interface bindings; Just embed and get started!
 
 ## ━ APIs
+
+### ━ Vital::Lua::create() (Shared)
+##### @Objective: Creates a new VM.
+```c++
+vital_vm* vm = new Vital::Lua::create()
+```
