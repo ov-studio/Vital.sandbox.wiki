@@ -98,7 +98,7 @@ void result = vm -> createMetaTable(std::string value);
 ##### @Objective: Pops the topmost value (`table`) and assigns it as new `metatable` to the value (located at specified index).
 > ##### ℹ️ index.metatable = (topmost value, i.e value at stack index -1)
 ```c++
-void result = vm -> setMetaTable(int index);
+void result = vm -> setMetaTable(int index = 1);
 ```
 ```c++
 void result = vm -> setMetaTable(std::string index);
