@@ -1,4 +1,4 @@
-## ━ Checkers
+## ━ Methods
 
 ### ━ vm::isNil()
 ##### @Objective: Verifies whether vm's specified stack index contains a `nil` value.
