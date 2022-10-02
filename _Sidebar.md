@@ -1,5 +1,6 @@
 ### ━ APIs:
   - **━ Lua**
+    - [API](https://github.com/ov-studio/Vital.sandbox/wiki/API:-Lua)
   - **━ JS**
 
 ### ━ Sandboxes
