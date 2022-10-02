@@ -1,6 +1,6 @@
 ### ━ APIs:
   - **━ Lua**
-    - [Binding](https://github.com/ov-studio/Vital.sandbox/wiki/API:-Binding)
+    - [Binding](https://github.com/ov-studio/Vital.sandbox/wiki/API:-Lua:-Binding)
     - [API](https://github.com/ov-studio/Vital.sandbox/wiki/API:-Lua)
       - [Checker](https://github.com/ov-studio/Vital.sandbox/wiki/API:-Lua:-Checker)
       - [Setter](https://github.com/ov-studio/Vital.sandbox/wiki/API:-Lua:-Setter)
