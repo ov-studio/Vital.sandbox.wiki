@@ -73,7 +73,7 @@ void result = vm -> createObject();
 
 ---
 
-### ━ vm::setTable()
+### ━ vm::setObject()
 ##### @Objective: Pops topmost and second topmost values and appends to the `table` (located at specified index).
 > ##### ℹ️ index[(second topmost value, i.e value at stack index -2)] = (topmost value, i.e value at stack index -1)
 ```c++
@@ -82,14 +82,14 @@ void result = vm -> setTable(int index = 1);
 
 ---
 
-### ━ vm::setTableField()
-##### @Objective: Pops topmost value and appends to the `table` (located at specified index) at provided index value.
+### ━ vm::setObjectField()
+##### @Objective: Pops topmost value and appends to the `object` (located at specified index) at provided index value.
 > ##### ℹ️ index[value] = (topmost value, i.e value at stack index -1)
 ```c++
-void result = vm -> setTableField(int value, int index = 1);
+void result = vm -> setObjectField(int value, int index = 1);
 ```
 ```c++
-void result = vm -> setTableField(std::string value, int index = 1);
+void result = vm -> setObjectField(std::string value, int index = 1);
 ```
 
 ---
