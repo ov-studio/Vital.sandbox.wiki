@@ -35,5 +35,5 @@ bool result = Vital::Lua::API::unbind(std::string parent, std::string name, vita
 ### ━ Vital::Lua::API::boot()
 ##### @Objective: Boots all custom implemented library bindings.
 ```c++
-bool result = Vital::Lua::API::boot;
+bool result = Vital::Lua::API::boot();
 ```
