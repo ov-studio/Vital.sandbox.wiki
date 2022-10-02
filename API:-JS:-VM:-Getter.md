@@ -57,11 +57,20 @@ double result = vm -> getDouble(int index = 1);
 
 ---
 
-### ━ vm::getTable()
-##### @Objective: Pops topmost value as index of `table` (located at specified index) and pushes its value at the top of the stack.
+### ━ vm::getArray()
+##### @Objective: Pops topmost value as index of `array` (located at specified index) and pushes its value at the top of the stack.
 > ##### ℹ️ index[(topmost value, i.e value at stack index -1)]
 ```c++
-bool result = vm -> getTable(int index = 1);
+bool result = vm -> getArray(int index = 1);
+```
+
+---
+
+### ━ vm::getObject()
+##### @Objective: Pops topmost value as index of `object` (located at specified index) and pushes its value at the top of the stack.
+> ##### ℹ️ index[(topmost value, i.e value at stack index -1)]
+```c++
+bool result = vm -> getObject(int index = 1);
 ```
 
 ---
