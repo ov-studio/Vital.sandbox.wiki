@@ -23,3 +23,43 @@ void result = vm -> setNil();
 ```c++
 void result = vm -> setBool(bool value);
 ```
+
+---
+
+### ━ vm::setString()
+##### @Objective: Pushes `string` value at the top of the stack.
+```c++
+void result = vm -> setString(std::string& value);
+```
+
+---
+
+### ━ vm::setInt()
+##### @Objective: Pushes `number` (integer) value at the top of the stack.
+```c++
+void result = vm -> setInt(int value);
+```
+
+---
+
+### ━ vm::setFloat()
+##### @Objective: Pushes `number` (float) value at the top of the stack.
+```c++
+void result = vm -> setFloat(float value);
+```
+
+---
+
+### ━ vm::setDouble()
+##### @Objective: Pushes `number` (double) value at the top of the stack.
+```c++
+void result = vm -> setDouble(double value);
+```
+
+---
+
+### ━ vm::createTable()
+##### @Objective: Pushes a new empty `table` value at the top of the stack.
+```c++
+void result = vm -> createTable();
+```
