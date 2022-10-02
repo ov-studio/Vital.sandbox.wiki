@@ -67,7 +67,7 @@ void result = vm -> getTable(int index);
 ---
 
 ### ━ vm::getTableField()
-##### @Objective: Pushes value from `table` (located at specified index) with provided index value and pushes it at the top of the stack.
+##### @Objective: Pushes value of `table` (located at specified index) at provided index value and pushes it at the top of the stack.
 > ##### ℹ️ index[value]
 ```c++
 void result = vm -> getTableField(int value, int index = 1);
