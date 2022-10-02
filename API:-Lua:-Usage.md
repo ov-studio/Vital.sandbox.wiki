@@ -40,14 +40,16 @@ Our abstraction layer supports creation/management of multiple vm's, custom erro
     ```c++
     auto testVM = new Vital::Lua::create();
     std::string testString = R"(
-        local result = greetMe("Aviril")
-        print(result) --"Hello Aviril"
-        local result = greetMe("Аниса")
-        print(result) --"Hello Аниса"
-        local result = greetMe("Tron")
-        print(result) --"Hello Tron"
-        local result = greetMe("Mario")
-        print(result) --"Hello Mario"
+        print(greetMe("Aviril"))
+        print(greetMe("Аниса"))
+        print(greetMe("Tron"))
+        print(greetMe("Mario"))
     )";
     testVM -> loadString(testString); // Executes our string on the vm
+    ```
+    ```
+    Hello Aviril
+    Hello Аниса
+    Hello Tron
+    Hello Mario
     ```
