@@ -73,11 +73,20 @@ void result = vm -> createObject();
 
 ---
 
-### ━ vm::setObject()
-##### @Objective: Pops topmost and second topmost values and appends to the `table` (located at specified index).
+### ━ vm::setArray()
+##### @Objective: Pops topmost and second topmost values and appends to the `array` (located at specified index).
 > ##### ℹ️ index[(second topmost value, i.e value at stack index -2)] = (topmost value, i.e value at stack index -1)
 ```c++
-void result = vm -> setTable(int index = 1);
+void result = vm -> setArray(int index = 1);
+```
+
+---
+
+### ━ vm::setObject()
+##### @Objective: Pops topmost and second topmost values and appends to the `object` (located at specified index).
+> ##### ℹ️ index[(second topmost value, i.e value at stack index -2)] = (topmost value, i.e value at stack index -1)
+```c++
+void result = vm -> setObject(int index = 1);
 ```
 
 ---
