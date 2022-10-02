@@ -36,7 +36,7 @@ Our abstraction layer supports creation/management of multiple vm's, custom erro
     ```c++
     Vital::Lua::API::boot(); // Boots the bindings and custom libraries provided by Vital
     ```
-4. Hurray! Its finally time to create a VM and test our application:
+4. Hurray! Its finally time to create a VM as per [**vm**](https://github.com/ov-studio/Vital.sandbox/wiki/API:-Lua:-VM) and test our application:
     ```c++
     std::string testScript = R"(
         print(greetMe("Aviril"))
