@@ -6,6 +6,7 @@
       - [Getter](https://github.com/ov-studio/Vital.sandbox/wiki/API:-Lua:-Getter)
       - [Pusher](https://github.com/ov-studio/Vital.sandbox/wiki/API:-Lua:-Pusher)
       - [Registerer](https://github.com/ov-studio/Vital.sandbox/wiki/API:-Lua:-Registerer)
+    - [Bind](https://github.com/ov-studio/Vital.sandbox/wiki/API:-Lua)
   - **━ JS**
 
 ### ━ Sandboxes
