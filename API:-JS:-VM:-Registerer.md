@@ -51,7 +51,7 @@ void result = vm -> registerDouble(std::string index, double value);
 ```c++
 void result = vm -> registerFunction(std::string index, vital_exec& exec);
 ```
-> ##### ℹ️ Unlike the above, it registers to the global parent (`table`). Useful for namespacing your functions.
+> ##### ℹ️ Unlike the above, it registers to the global parent (`object`). Useful for namespacing your functions.
 ```c++
 void result = vm -> registerFunction(std::string index, vital_exec& exec, std::string parent);
 ```
