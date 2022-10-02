@@ -57,10 +57,18 @@ void result = vm -> setDouble(double value);
 
 ---
 
-### ━ vm::createTable()
-##### @Objective: Pushes a new empty `table` value at the top of the stack.
+### ━ vm::createArray()
+##### @Objective: Pushes a new empty `array` value at the top of the stack.
 ```c++
-void result = vm -> createTable();
+void result = vm -> createArray();
+```
+
+---
+
+### ━ vm::createObject()
+##### @Objective: Pushes a new empty `object` value at the top of the stack.
+```c++
+void result = vm -> createObject();
 ```
 
 ---
