@@ -18,11 +18,9 @@ Vital::Lua::API::onErrorHandle([](std::string& err) -> void {
 ```c++
 bind("engine", "getSystemTick", [](vital_ref* ref) -> int {
     auto vm = fetchVM(ref); // Fetches vm by state's reference
-
     std::string name = vm -> getString(-1) // Get the topmost, i.e, string from the vm's stack
     std::string result = "Hello " + name; // Create a result "Hello <name>"
     vm -> setString(result); // Push the result to vm's stack
-
     return 1; // Number of values to return as result to the caller, in this case its just 1 value 'result'
 });
 ```
