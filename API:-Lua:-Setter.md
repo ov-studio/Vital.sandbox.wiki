@@ -59,7 +59,6 @@ void result = vm -> setDouble(double value);
 
 ### ━ vm::createTable()
 ##### @Objective: Pushes a new empty `table` value at the top of the stack.
-> ##### ℹ️ index[(second topmost value, i.e value at stack index -2)] = (topmost value, i.e value at stack index -1).
 ```c++
 void result = vm -> createTable();
 ```
@@ -80,4 +79,7 @@ void result = vm -> setTable(int index = 1);
 > ##### ℹ️ index[value] = (topmost value, i.e value at stack index -1).
 ```c++
 void result = vm -> setTableField(int value, int index = 1);
+```
+```c++
+void result = vm -> setTableField(std::string value, int index = 1);
 ```
