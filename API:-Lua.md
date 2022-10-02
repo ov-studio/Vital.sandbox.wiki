@@ -50,3 +50,11 @@ bool result = vm -> pop(int count = 1);
 ```c++
 bool result = vm -> loadString(std::string& buffer);
 ```
+
+---
+
+### ━ vm::throwError()
+##### @Objective: Throws a error with call stack details.
+```c++
+bool result = vm -> throwError(std::string& error);
+```
