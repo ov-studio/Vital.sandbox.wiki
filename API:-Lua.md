@@ -11,5 +11,13 @@ Our abstraction layer supports creation/management of multiple vm's, custom erro
 ### ━ Vital::Lua::create()
 ##### @Objective: Creates a new VM.
 ```c++
-vital_vm* vm = new Vital::Lua::create()
+vital_vm* vm = new Vital::Lua::create();
+```
+
+## ━ Methods
+
+### ━ vm::isNil()
+##### @Objective: Verifies whether the specified index of stack is a `nil` value.
+```c++
+bool result = vm -> isNil(int index);
 ```
