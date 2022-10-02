@@ -86,7 +86,7 @@ void result = vm -> setTable(int index = 1);
 ##### @Objective: Pops topmost value and appends to the `array` (located at specified index) at provided index value.
 > ##### ℹ️ index[value] = (topmost value, i.e value at stack index -1)
 ```c++
-void result = vm -> setObjectField(int value, int index = 1);
+void result = vm -> setArrayField(int value, int index = 1);
 ```
 
 ---
