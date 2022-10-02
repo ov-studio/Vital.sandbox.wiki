@@ -53,3 +53,27 @@ bool result = vm -> isNumber(int index);
 ```c++
 bool result = vm -> isTable(int index);
 ```
+
+---
+
+### ━ vm::isThread()
+##### @Objective: Verifies whether the specified index of stack contains a `thread` value.
+```c++
+bool result = vm -> isThread(int index);
+```
+
+---
+
+### ━ vm::isUserData()
+##### @Objective: Verifies whether the specified index of stack contains a `userdata` value.
+```c++
+bool result = vm -> isUserData(int index);
+```
+
+---
+
+### ━ vm::isFunction()
+##### @Objective: Verifies whether the specified index of stack contains a `function` value.
+```c++
+bool result = vm -> isFunction(int index);
+```
