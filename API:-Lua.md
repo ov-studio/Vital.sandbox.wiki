@@ -34,3 +34,19 @@ vital_vm* vm = Vital::Lua::fetchVM(vital_ref* vm);
 ```c++
 bool result = vm -> destroy();
 ```
+
+---
+
+### ━ vm::pop()
+##### @Objective: Pops specified number of values from top of the stack.
+```c++
+bool result = vm -> pop(int count = 1);
+```
+
+---
+
+### ━ vm::loadString()
+##### @Objective: Runs specified buffer on the vm.
+```c++
+bool result = vm -> loadString(std::string& buffer);
+```
