@@ -66,26 +66,20 @@ bool result = vm -> getTable(int index = 1);
 
 ---
 
-### ━ vm::getTableField()
-##### @Objective: Fetches value of `table` (located at specified index) from provided index value and pushes it at the top of the stack.
+### ━ vm::getArrayField()
+##### @Objective: Fetches value of `array` (located at specified index) from provided index value and pushes it at the top of the stack.
 > ##### ℹ️ index[value]
 ```c++
-bool result = vm -> getTableField(int value, int index = 1);
-```
-```c++
-bool result = vm -> getTableField(std::string value, int index = 1);
+bool result = vm -> getArrayField(int value, int index = 1);
 ```
 
 ---
 
-### ━ vm::getMetaTable()
-##### @Objective: Pushes the `metatable` of value (located at specified index) at the top of the stack.
-> ##### ℹ️ index.metatable
+### ━ vm::getObjectField()
+##### @Objective: Fetches value of `object` (located at specified index) from provided index value and pushes it at the top of the stack.
+> ##### ℹ️ index[value]
 ```c++
-bool result = vm -> getMetaTable(int index = 1);
-```
-```c++
-bool result = vm -> getMetaTable(std::string index);
+bool result = vm -> getObjectField(std::string value, int index = 1);
 ```
 
 ---
