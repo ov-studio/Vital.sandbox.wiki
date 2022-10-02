@@ -54,5 +54,12 @@ Our abstraction layer supports creation/management of multiple vm's, custom erro
     Hello Mario
     ```
 
-## ━ How to find further C++ & Sandbox APis?
+## ━ What Sandbox APIs does Vital provides natively?
+We've implemented our custom modules to highly upgrade lua internally. By default Lua's deprived of namespaces, classes, filesystem, crypto (hashing, encoding/decoding, encrypting/decrypting) etc features; We integrate and provide them out of the box for you.
+
+Although its not just limited to that, we've extended existing modules to have more appropriate sandboxing features from engine perspective, like `quaternion`, `matrix` libraries under `math` module.
+
+You can read about each modules in-detail by navigating under '**Sandbox - Lua**` section.
+
+## ━ How to find further C++ & Sandbox APIs?
 Kindly refer the sidebar 👉🏻 under **Lua** section for further details that you prefer to dive into.
