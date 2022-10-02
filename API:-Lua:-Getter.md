@@ -90,18 +90,10 @@ void result = vm -> getMetaTable(std::string index);
 
 ---
 
-### ━ vm::createUserData()
-##### @Objective: Pushes a new `userdata` at the top of the stack and points it to specified pointer.
+### ━ vm::getUserData()
+##### @Objective: Retrieves `userdata` value from stack's specified index.
 ```c++
-void result = vm -> createUserData(void* value);
-```
-
----
-
-### ━ vm::setUserData()
-##### @Objective: Pushes provided `userdata` at the top of the stack.
-```c++
-void result = vm -> setUserData(void* value);
+void result = vm -> getUserData(int index);
 ```
 
 ---
