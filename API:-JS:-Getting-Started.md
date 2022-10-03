@@ -13,7 +13,7 @@ Our abstraction layer supports creation/management of multiple vm's, custom erro
     For example an error handler that prints the outputs to console would look something similar:
     ```c++
     // Import our header file
-    #include <Sandbox/lua/public/api.h>
+    #include <Sandbox/js/public/api.h>
 
     Vital::Sandbox::JS::API::onErrorHandle([](std::string& err) -> void {
         std::cout << "\nError" << err;
