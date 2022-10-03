@@ -1,17 +1,17 @@
 ## ━ APIs
 
-### ━ Vital::JS::create()
+### ━ Vital::Sandbox::JS::create()
 ##### @Objective: Creates a new VM.
 ```c++
-vital_vm* vm = new Vital::JS::create();
+vital_vm* vm = new Vital::Sandbox::JS::create();
 ```
 
 ---
 
-### ━ Vital::JS::fetchVM()
+### ━ Vital::Sandbox::JS::fetchVM()
 ##### @Objective: Retrieves vm by its state's reference.
 ```c++
-vital_vm* vm = Vital::JS::fetchVM(vital_ref* vm);
+vital_vm* vm = Vital::Sandbox::JS::fetchVM(vital_ref* vm);
 ```
 
 ## ━ Methods
