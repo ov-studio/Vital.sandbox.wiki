@@ -25,7 +25,7 @@ Our abstraction layer supports creation/management of multiple vm's, custom erro
     ```
     ```c++
     Vital::Sandbox::JS::API::bind("__G", "greetMe", [](vital_ref* ref) -> int {
-        auto vm = fetchVM(ref); // Fetches vm by state's reference
+        auto vm = Vital::Sandbox::JS::fetchVM(ref); // Fetches vm by state's reference
         std::string name = vm -> getString(-1) // Get the topmost (i.e, value at index -1) string from the vm's stack
         std::string result = "Hello " + name; // Create a result "Hello <name>"
         vm -> setString(result); // Push the result to vm's stack
