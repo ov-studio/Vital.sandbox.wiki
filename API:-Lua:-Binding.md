@@ -1,39 +1,39 @@
 ## ━ APIs
 
-### ━ Vital::Lua::API::onErrorHandle()
+### ━ Vital::Sandbox::Lua::API::onErrorHandle()
 ##### @Objective: Attaches an error handler.
 ```c++
-bool result = Vital::Lua::API::onErrorHandle(std::function<void(std::string&)> exec);
+bool result = Vital::Sandbox::Lua::API::onErrorHandle(std::function<void(std::string&)> exec);
 ```
 
 ---
 
-### ━ Vital::Lua::API::error()
+### ━ Vital::Sandbox::Lua::API::error()
 ##### @Objective: Throws a error explicitly without any callstack details.
 ```c++
-bool result = Vital::Lua::API::error(std::string& error);
+bool result = Vital::Sandbox::Lua::API::error(std::string& error);
 ```
 
 ---
 
-### ━ Vital::Lua::API::bind()
+### ━ Vital::Sandbox::Lua::API::bind()
 ##### @Objective: Binds a C++ function to Lua vms.
 ```c++
-bool result = Vital::Lua::API::bind(std::string parent, std::string name, vital_exec exec);
+bool result = Vital::Sandbox::Lua::API::bind(std::string parent, std::string name, vital_exec exec);
 ```
 
 ---
 
-### ━ Vital::Lua::API::unbind()
+### ━ Vital::Sandbox::Lua::API::unbind()
 ##### @Objective: Unbinds bound C++ function from Lua vms.
 ```c++
-bool result = Vital::Lua::API::unbind(std::string parent, std::string name, vital_exec exec);
+bool result = Vital::Sandbox::Lua::API::unbind(std::string parent, std::string name, vital_exec exec);
 ```
 
 ---
 
-### ━ Vital::Lua::API::boot()
+### ━ Vital::Sandbox::Lua::API::boot()
 ##### @Objective: Boots all custom implemented library bindings.
 ```c++
-bool result = Vital::Lua::API::boot();
+bool result = Vital::Sandbox::Lua::API::boot();
 ```
