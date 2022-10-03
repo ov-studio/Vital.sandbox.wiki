@@ -20,7 +20,7 @@ Our abstraction layer supports creation/management of multiple vm's, custom erro
     
     For example a JS function called `greetMe` that greets by accepting name as parameter would look something similar:
     ```js
-    local result = greetMe("World")
+    var result = greetMe("World")
     print(result) // "Hello World"
     ```
     ```c++
