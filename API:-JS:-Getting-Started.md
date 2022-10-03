@@ -12,7 +12,7 @@ Our abstraction layer supports creation/management of multiple vm's, custom erro
 
     For example an error handler that prints the outputs to console would look something similar:
     ```c++
-    Vital::JS::API::onErrorHandle([](std::string& err) -> void {
+    Vital::Sandbox::JS::API::onErrorHandle([](std::string& err) -> void {
         std::cout << "\nError" << err;
     });
     ```
@@ -34,7 +34,7 @@ Our abstraction layer supports creation/management of multiple vm's, custom erro
     ```
 3. Since we've got error handler and our bindings ready, its time to boot them as indicated below:
     ```c++
-    Vital::JS::API::boot(); // Boots the bindings and custom libraries provided by Vital
+    Vital::Sandbox::JS::API::boot(); // Boots the bindings and custom libraries provided by Vital
     ```
 4. Hurray! Its finally time to create a VM as per [**vm**](https://github.com/ov-studio/Vital.sandbox/wiki/API:-JS:-VM) and test our application:
     ```c++
@@ -44,7 +44,7 @@ Our abstraction layer supports creation/management of multiple vm's, custom erro
         print(greetMe("Tron"))
         print(greetMe("Mario"))
     )";
-    auto testVM = new Vital::JS::create();
+    auto testVM = new Vital::Sandbox::JS::create();
     testVM -> loadString(testScript); // Executes our string on the vm
     ```
     ```
