@@ -1,17 +1,17 @@
 ## ━ APIs
 
-### ━ Vital::Lua::create()
+### ━ Vital::Sandbox::Lua::create()
 ##### @Objective: Creates a new VM.
 ```c++
-vital_vm* vm = new Vital::Lua::create();
+vital_vm* vm = new Vital::Sandbox::Lua::create();
 ```
 
 ---
 
-### ━ Vital::Lua::fetchVM()
+### ━ Vital::Sandbox::Lua::fetchVM()
 ##### @Objective: Retrieves vm by its state's reference.
 ```c++
-vital_vm* vm = Vital::Lua::fetchVM(vital_ref* vm);
+vital_vm* vm = Vital::Sandbox::Lua::fetchVM(vital_ref* vm);
 ```
 
 ## ━ Methods
