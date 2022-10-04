@@ -18,29 +18,17 @@ void result = vm -> registerString(std::string index, std::string& value);
 
 ---
 
-### ━ vm::registerInt()
-##### @Objective: Assigns provided `number` (integer) value to the `object`'s (located at topmost index of the stack) specified index.
+### ━ vm::registerNumber()
+##### @Objective: Assigns provided `number` value to the `object`'s (located at topmost index of the stack) specified index.
 > ##### ℹ️ (topmost value, i.e value at stack index -1)[index] = value
 ```c++
-void result = vm -> registerInt(std::string index, int value);
+void result = vm -> registerNumber(std::string index, int value);
 ```
-
----
-
-### ━ vm::registerFloat()
-##### @Objective: Assigns provided `number` (float) value to the `object`'s (located at topmost index of the stack) specified index.
-> ##### ℹ️ (topmost value, i.e value at stack index -1)[index] = value
 ```c++
-void result = vm -> registerFloat(std::string index, float value);
+void result = vm -> registerNumber(std::string index, float value);
 ```
-
----
-
-### ━ vm::registerDouble()
-##### @Objective: Assigns provided `number` (double) value to the `object`'s (located at topmost index of the stack) specified index.
-> ##### ℹ️ (topmost value, i.e value at stack index -1)[index] = value
 ```c++
-void result = vm -> registerDouble(std::string index, double value);
+void result = vm -> registerNumber(std::string index, double value);
 ```
 
 ---
