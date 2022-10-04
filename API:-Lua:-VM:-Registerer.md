@@ -6,6 +6,9 @@
 ```c++
 void result = vm -> registerBool(std::string index, bool value);
 ```
+```c++
+void result = vm -> registerBool(std::string index, bool value, std::string parent);
+```
 
 ---
 
@@ -14,6 +17,9 @@ void result = vm -> registerBool(std::string index, bool value);
 > ##### ℹ️ (topmost value, i.e value at stack index -1)[index] = value
 ```c++
 void result = vm -> registerString(std::string index, std::string& value);
+```
+```c++
+void result = vm -> registerString(std::string index, std::string& value, std::string parent);
 ```
 
 ---
@@ -25,10 +31,19 @@ void result = vm -> registerString(std::string index, std::string& value);
 void result = vm -> registerNumber(std::string index, int value);
 ```
 ```c++
+void result = vm -> registerNumber(std::string index, int value, std::string parent);
+```
+```c++
 void result = vm -> registerNumber(std::string index, float value);
 ```
 ```c++
+void result = vm -> registerNumber(std::string index, float value, std::string parent);
+```
+```c++
 void result = vm -> registerNumber(std::string index, double value);
+```
+```c++
+void result = vm -> registerNumber(std::string index, double value, std::string parent);
 ```
 
 ---
