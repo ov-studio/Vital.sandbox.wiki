@@ -4,60 +4,60 @@ File module simulates file system as may have been observed in other languages (
 
 ## ━ APIs
 
-### ━ file:resolve() (Shared)
+### ━ file.resolve() (Shared)
 ##### @Objective: Resolves & returns resolved path.
 ```lua
-local string: result = file:resolve(
+local string: result = file.resolve(
   string: path
 )
 ```
 
 ---
 
-### ━ file:exists() (Shared)
+### ━ file.exists() (Shared)
 ##### @Objective: Verifies whether the specified file exists.
 ```lua
-local bool: result = file:exists(
+local bool: result = file.exists(
   string: path
 )
 ```
 
 ---
 
-### ━ file:size() (Shared)
+### ━ file.size() (Shared)
 ##### @Objective: Retrieves size of file.
 ```lua
-local int: result = file:size(
+local int: result = file.size(
   string: path
 )
 ```
 
 ---
 
-### ━ file:delete() (Shared)
+### ━ file.delete() (Shared)
 ##### @Objective: Deletes the specified file.
 ```lua
-local bool: result = file:delete(
+local bool: result = file.delete(
   string: path
 )
 ```
 
 ---
 
-### ━ file:read() (Shared)
+### ━ file.read() (Shared)
 ##### @Objective: Retrieves specified path's buffer data.
 ```lua
-local string: result = file:read(
+local string: result = file.read(
   string: path
 )
 ```
 
 ---
 
-### ━ file:write() (Shared)
+### ━ file.write() (Shared)
 ##### @Objective: Writes buffer data to a specified path.
 ```lua
-local bool: result = file:write(
+local bool: result = file.write(
   string: path,
   string: data
 )
@@ -65,10 +65,10 @@ local bool: result = file:write(
 
 ---
 
-### ━ file:fetchContents() (Shared)
+### ━ file.fetchContents() (Shared)
 ##### @Objective: Retrieves content of specified path.
 ```lua
-local table: result = file:fetchContents(
+local table: result = file.fetchContents(
   string: path,
   bool: fetchDirs
 )
