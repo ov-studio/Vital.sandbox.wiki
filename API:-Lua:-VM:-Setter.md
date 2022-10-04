@@ -34,7 +34,7 @@ void result = vm -> setString(std::string& value);
 ---
 
 ### ━ vm::setNumber()
-##### @Objective: Pushes provided `number` (integer) value at the top of the stack.
+##### @Objective: Pushes provided `number` value at the top of the stack.
 ```c++
 void result = vm -> setNumber(int value);
 ```
