@@ -26,6 +26,7 @@ void result = vm -> pushNumber(int value);
 ```
 ```c++
 void result = vm -> pushNumber(float value);
+```
 ```c++
 void result = vm -> pushNumber(double value);
 ```
