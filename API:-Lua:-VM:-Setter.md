@@ -38,19 +38,9 @@ void result = vm -> setString(std::string& value);
 ```c++
 void result = vm -> setNumber(int value);
 ```
-
----
-
-### ━ vm::setNumber()
-##### @Objective: Pushes provided `number` (float) value at the top of the stack.
 ```c++
 void result = vm -> setNumber(float value);
 ```
-
----
-
-### ━ vm::setNumber()
-##### @Objective: Pushes provided `number` (double) value at the top of the stack.
 ```c++
 void result = vm -> setNumber(double value);
 ```
