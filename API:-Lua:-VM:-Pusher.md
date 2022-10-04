@@ -18,29 +18,16 @@ void result = vm -> pushString(std::string& value);
 
 ---
 
-### ━ vm::pushInt()
-##### @Objective: Pushes provided `number` (integer) value to the `table` (located at topmost index of the stack).
+### ━ vm::pushNumber()
+##### @Objective: Pushes provided `number` value to the `table` (located at topmost index of the stack).
 > ##### ℹ️ (topmost value, i.e value at stack index -1).insert(value)
 ```c++
-void result = vm -> pushInt(int value);
+void result = vm -> pushNumber(int value);
 ```
-
----
-
-### ━ vm::pushFloat()
-##### @Objective: Pushes provided `number` (float) value to the `table` (located at topmost index of the stack).
-> ##### ℹ️ (topmost value, i.e value at stack index -1).insert(value)
 ```c++
-void result = vm -> pushFloat(float value);
-```
-
----
-
-### ━ vm::pushDouble()
-##### @Objective: Pushes provided `number` (double) value to the `table` (located at topmost index of the stack).
-> ##### ℹ️ (topmost value, i.e value at stack index -1).insert(value)
+void result = vm -> pushNumber(float value);
 ```c++
-void result = vm -> pushDouble(double value);
+void result = vm -> pushNumber(double value);
 ```
 
 ---
