@@ -33,26 +33,26 @@ std::string result = vm -> getString(int index = 1);
 
 ---
 
-### ━ vm::getInt()
+### ━ vm::getNumber()
 ##### @Objective: Retrieves `number` (integer) value from stack's specified index.
 ```c++
-int result = vm -> getInt(int index = 1);
+int result = vm -> getNumber(int index = 1);
 ```
 
 ---
 
-### ━ vm::getFloat()
+### ━ vm::getNumber()
 ##### @Objective: Retrieves `number` (float) value from stack's specified index.
 ```c++
-float result = vm -> getFloat(int index = 1);
+float result = vm -> getNumber(int index = 1);
 ```
 
 ---
 
-### ━ vm::getDouble()
+### ━ vm::getNumber()
 ##### @Objective: Retrieves `number` (double) value from stack's specified index.
 ```c++
-double result = vm -> getDouble(int index = 1);
+double result = vm -> getNumber(int index = 1);
 ```
 
 ---
