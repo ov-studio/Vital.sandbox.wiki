@@ -98,7 +98,7 @@ void result = vm -> setMetaTable(std::string index);
 
 ### ━ vm::createNamespace()
 ##### @Objective: Pushes a new `namespace` (global `table`) at the top of the stack.
-> ##### ℹ️ Incase if the namespace already exists, it pushes the same instance on the stack.
+> ##### ⚠️ Incase if the namespace already exists, it pushes the same instance on the stack.
 > ##### ℹ️ __G[parent] = {}
 ```c++
 void result = vm -> createNamespace(std::string parent);
