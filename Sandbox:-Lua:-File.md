@@ -65,10 +65,10 @@ local bool: result = file.write(
 
 ---
 
-### ━ file.fetchContents() (Shared)
+### ━ file.contents() (Shared)
 ##### @Objective: Retrieves content of specified path.
 ```lua
-local table: result = file.fetchContents(
+local table: result = file.contents(
   string: path,
   bool: fetchDirs
 )
