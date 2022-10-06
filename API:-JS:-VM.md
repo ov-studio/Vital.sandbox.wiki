@@ -48,5 +48,5 @@ bool result = vm -> loadString(std::string& buffer);
 ### ━ vm::throwError()
 ##### @Objective: Throws a error with call stack details.
 ```c++
-bool result = vm -> throwError(std::string& error);
+bool result = vm -> throwError(std::string& error = "");
 ```
