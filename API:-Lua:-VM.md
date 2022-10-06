@@ -37,6 +37,14 @@ bool result = vm -> pop(int count = 1);
 
 ---
 
+### ━ vm::execute()
+##### @Objective: Executes a C++ function safely on the vm while reporting encountered exceptions.
+```c++
+int result = vm -> execute(std::function<int()> exec);
+```
+
+---
+
 ### ━ vm::loadString()
 ##### @Objective: Runs specified buffer on the vm.
 ```c++
