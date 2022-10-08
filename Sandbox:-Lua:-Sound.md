@@ -16,7 +16,7 @@ local userdata: sound = sound.create(
 )
 ```
 
-## ━ Sub APIs
+## ━ Categories
 
 - [**Checker**](https://github.com/ov-studio/Vital.sandbox/wiki/Sandbox:-Lua:-Sound:-Checker)
 - [**Setter**](https://github.com/ov-studio/Vital.sandbox/wiki/Sandbox:-Lua:-Sound:-Setter)
