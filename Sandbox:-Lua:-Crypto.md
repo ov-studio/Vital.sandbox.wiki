@@ -16,10 +16,10 @@ Vital exposes custom crypto module (hashing, encoding/decoding, encrypting/decry
 
 ## ━ APIs
 
-### ━ crypto:hash() (Shared)
+### ━ crypto.hash() (Shared)
 ##### @Objective: Hashes provided buffer using specified alogrithm.
 ```lua
-local string: result = crypto:hash(
+local string: result = crypto.hash(
   string: mode, --Hash mode to use (Refer the attached list above)
   string: buffer
 )
@@ -27,30 +27,30 @@ local string: result = crypto:hash(
 
 ---
 
-### ━ crypto:encode() (Shared)
+### ━ crypto.encode() (Shared)
 ##### @Objective: Encodes provided buffer.
 ```lua
-local string: result = crypto:encode(
+local string: result = crypto.encode(
   string: buffer
 )
 ```
 
 ---
 
-### ━ crypto:decode() (Shared)
+### ━ crypto.decode() (Shared)
 ##### @Objective: Decodes provided buffer.
 ```lua
-local string: result = crypto:decode(
+local string: result = crypto.decode(
   string: buffer
 )
 ```
 
 ---
 
-### ━ crypto:encrypt() (Shared)
+### ━ crypto.encrypt() (Shared)
 ##### @Objective: Encrypts provided buffer using specified alogrithm.
 ```lua
-local string: result, string: iv = crypto:encrypt(
+local string: result, string: iv = crypto.encrypt(
   string: mode, --Encryption mode to use (Refer the attached list above)
   string: buffer,
   string: key
@@ -59,11 +59,11 @@ local string: result, string: iv = crypto:encrypt(
 
 ---
 
-### ━ crypto:decrypt() (Shared)
+### ━ crypto.decrypt() (Shared)
 ##### @Objective: Decrypts provided buffer using specified alogrithm.
-> ##### ⚠️ Exact IV given by `crypto:encrypt()` must be provided for successful decryption.
+> ##### ⚠️ Exact IV given by `crypto.encrypt()` must be provided for successful decryption.
 ```lua
-local string: result, string: iv = crypto:decrypt(
+local string: result, string: iv = crypto.decrypt(
   string: mode, --Encryption mode to use (Refer the attached list above)
   string: buffer,
   string: key,
