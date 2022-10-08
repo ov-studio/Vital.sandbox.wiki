@@ -2,7 +2,7 @@
 
 ### ━ sound.isPlaying()
 ##### @Objective: Retrieves sound's playing state.
-```c++
+```lua
 local bool: result = sound.isPlaying(
   userdata: sound*
 );
