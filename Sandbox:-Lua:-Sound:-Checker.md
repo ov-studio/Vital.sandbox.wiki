@@ -27,3 +27,33 @@ local bool: result = sound.isLooped(
   userdata: sound*
 )
 ```
+
+---
+
+### ━ sound.isVolumeRamped()
+##### @Objective: Verifies whether the sound's volume is ramped.
+```lua
+local bool: result = sound.isVolumeRamped(
+  userdata: sound*
+)
+```
+
+---
+
+### ━ sound.isMuted()
+##### @Objective: Verifies whether the sound's muted.
+```lua
+local bool: result = sound.isMuted(
+  userdata: sound*
+)
+```
+
+---
+
+### ━ sound.is3D()
+##### @Objective: Verifies whether the sound's in 3D mode.
+```lua
+local bool: result = sound.is3D(
+  userdata: sound*
+)
+```
