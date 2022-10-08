@@ -6,13 +6,6 @@ Bring your sandbox to life by utilizing our straightforward higher level scripti
 
 Want to build a game/server focusing heavily on music? footpath sound for your character? material sounds? or just an awesome environment ambience? Don't hold your breathe, FMOD best suits all your audio needs. 
 
-## ━ Modules
-
-- [**Checker**](https://github.com/ov-studio/Vital.sandbox/wiki/Sandbox:-Lua:-Sound:-Checker)
-- [**Setter**](https://github.com/ov-studio/Vital.sandbox/wiki/Sandbox:-Lua:-Sound:-Setter)
-- [**Getter**](https://github.com/ov-studio/Vital.sandbox/wiki/Sandbox:-Lua:-Sound:-Getter)
-- [**Pusher**](https://github.com/ov-studio/Vital.sandbox/wiki/Sandbox:-Lua:-Sound:-Pusher)
-
 ## ━ APIs
 
 ### ━ sound.create() (Shared)
@@ -22,3 +15,10 @@ local userdata: sound = sound.create(
   string: path
 )
 ```
+
+## ━ Sub APIs
+
+- [**Checker**](https://github.com/ov-studio/Vital.sandbox/wiki/Sandbox:-Lua:-Sound:-Checker)
+- [**Setter**](https://github.com/ov-studio/Vital.sandbox/wiki/Sandbox:-Lua:-Sound:-Setter)
+- [**Getter**](https://github.com/ov-studio/Vital.sandbox/wiki/Sandbox:-Lua:-Sound:-Getter)
+- [**Pusher**](https://github.com/ov-studio/Vital.sandbox/wiki/Sandbox:-Lua:-Sound:-Pusher)
