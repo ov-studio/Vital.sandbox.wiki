@@ -11,7 +11,7 @@ Want to build a game/server focusing heavily on music? footpath sound for your c
 ### ━ sound.create() (Shared)
 ##### @Objective: Creates a sound entity.
 ```lua
-local userdata: sound = sound.create(
+local userdata: sound* = sound.create(
   string: path
 )
 ```
