@@ -6,6 +6,13 @@ Bring your sandbox to life by utilizing our straightforward higher level scripti
 
 Want to build a game/server focusing heavily on music? footpath sound for your character? material sounds? or just an awesome environment ambience? Don't hold your breathe, FMOD best suits all your audio needs. 
 
+## ━ Methods
+
+- [**Checker**](https://github.com/ov-studio/Vital.sandbox/wiki/API:-Lua:-Checker)
+- [**Setter**](https://github.com/ov-studio/Vital.sandbox/wiki/API:-Lua:-Setter)
+- [**Getter**](https://github.com/ov-studio/Vital.sandbox/wiki/API:-Lua:-Getter)
+- [**Pusher**](https://github.com/ov-studio/Vital.sandbox/wiki/API:-Lua:-Pusher)
+
 ## ━ APIs
 
 ### ━ sound.create() (Shared)
