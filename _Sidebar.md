@@ -30,4 +30,5 @@
     - [Engine](https://github.com/ov-studio/Vital.sandbox/wiki/Sandbox:-Lua:-Engine)
     - [Crypto](https://github.com/ov-studio/Vital.sandbox/wiki/Sandbox:-Lua:-Crypto)
     - [File](https://github.com/ov-studio/Vital.sandbox/wiki/Sandbox:-Lua:-File)
+    - [Sound](https://github.com/ov-studio/Vital.sandbox/wiki/Sandbox:-Lua:-Sound)
   - **━ JS:**
