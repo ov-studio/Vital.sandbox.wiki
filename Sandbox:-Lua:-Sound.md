@@ -16,6 +16,16 @@ local userdata: sound* = sound.create(
 )
 ```
 
+---
+
+### ━ sound.destroy() (Shared)
+##### @Objective: Destroys an existing sound entity.
+```lua
+local bool: result = sound.destroy(
+  userdata: sound*
+)
+```
+
 ## ━ API Categories
 
 - [**Checker**](https://github.com/ov-studio/Vital.sandbox/wiki/Sandbox:-Lua:-Sound:-Checker)
