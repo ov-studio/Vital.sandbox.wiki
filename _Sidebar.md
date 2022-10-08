@@ -31,7 +31,7 @@
     - [Crypto](https://github.com/ov-studio/Vital.sandbox/wiki/Sandbox:-Lua:-Crypto)
     - [File](https://github.com/ov-studio/Vital.sandbox/wiki/Sandbox:-Lua:-File)
     - [Sound](https://github.com/ov-studio/Vital.sandbox/wiki/Sandbox:-Lua:-Sound)
-      - [**Checker**](https://github.com/ov-studio/Vital.sandbox/wiki/Sandbox:-Lua:-Sound:-Checker)
-      - [**Setter**](https://github.com/ov-studio/Vital.sandbox/wiki/Sandbox:-Lua:-Sound:-Setter)
-      - [**Getter**](https://github.com/ov-studio/Vital.sandbox/wiki/Sandbox:-Lua:-Sound:-Getter)
+      - [Checker](https://github.com/ov-studio/Vital.sandbox/wiki/Sandbox:-Lua:-Sound:-Checker)
+      - [Setter](https://github.com/ov-studio/Vital.sandbox/wiki/Sandbox:-Lua:-Sound:-Setter)
+      - [Getter](https://github.com/ov-studio/Vital.sandbox/wiki/Sandbox:-Lua:-Sound:-Getter)
   - **━ JS:**
