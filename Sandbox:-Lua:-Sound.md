@@ -6,7 +6,7 @@ Bring your sandbox to life by utilizing our straightforward higher level scripti
 
 Want to build a game/server focusing heavily on music? footpath sound for your character? material sounds? or just an awesome environment ambience? Don't hold your breathe, FMOD best suits all your audio needs. 
 
-## ━ Sub Modules
+## ━ Modules
 
 - [**Checker**](https://github.com/ov-studio/Vital.sandbox/wiki/Sandbox:-Lua:-Sound:-Checker)
 - [**Setter**](https://github.com/ov-studio/Vital.sandbox/wiki/Sandbox:-Lua:-Sound:-Setter)
