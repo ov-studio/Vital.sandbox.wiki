@@ -130,3 +130,14 @@ local bool: result = sound.setPan(
   int: value
 )
 ```
+
+---
+
+### ━ sound.setMixInputLevels()
+##### @Objective: Sets sound's pan.
+```lua
+local bool: result = sound.setMixInputLevels(
+  userdata: sound*,
+  table: level
+)
+```
