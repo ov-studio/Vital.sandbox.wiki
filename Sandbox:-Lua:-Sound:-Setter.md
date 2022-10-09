@@ -97,3 +97,14 @@ local bool: result = sound.setVolumeRamped(
   bool: state
 )
 ```
+
+---
+
+### ━ sound.setMuted()
+##### @Objective: Sets sound's mute state.
+```lua
+local bool: result = sound.setMuted(
+  userdata: sound*,
+  bool: state
+)
+```
