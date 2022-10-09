@@ -178,7 +178,7 @@ local bool: result = sound.setMixMatrix(
   table: matrix
 )
 
---Note: level table must be a 2D array of any size consisting float values
+--Note: matrix table must be a 2D array of any size consisting float values
 matrix: {
   {0, 0, 0, 0, ...},
   {0, 0, 0, 0, ...},
@@ -196,4 +196,31 @@ local bool: result = sound.set3D(
   userdata: sound*,
   bool: state
 )
+```
+
+
+---
+
+### ━ sound.set3DAttributes()
+##### @Objective: Sets sound's 3D attributes.
+```lua
+local bool: result = sound.set3DAttributes(
+  userdata: sound*,
+  table: position,
+  table: velocity
+)
+
+--Note: position table must be strictly in the format as indicated below:
+position: {
+  float: x = 0,
+  float: y = 0,
+  float: z = 0
+}
+
+--Note: velocity table must be strictly in the format as indicated below:
+velocity: {
+  float: x = 0,
+  float: y = 0,
+  float: z = 0
+}
 ```
