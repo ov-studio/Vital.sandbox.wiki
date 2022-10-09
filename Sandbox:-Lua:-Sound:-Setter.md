@@ -53,3 +53,36 @@ local bool: result = sound.setLoopPoint(
   int: endPoint
 )
 ```
+
+---
+
+### ━ sound.setPitch()
+##### @Objective: Sets sound's pitch.
+```lua
+local bool: result = sound.setPitch(
+  userdata: sound*,
+  int: value,
+)
+```
+
+---
+
+### ━ sound.setFrequency()
+##### @Objective: Sets sound's frequency.
+```lua
+local bool: result = sound.setFrequency(
+  userdata: sound*,
+  int: value,
+)
+```
+
+---
+
+### ━ sound.setVolume()
+##### @Objective: Sets sound's volume.
+```lua
+local bool: result = sound.setVolume(
+  userdata: sound*,
+  int: value,
+)
+```
