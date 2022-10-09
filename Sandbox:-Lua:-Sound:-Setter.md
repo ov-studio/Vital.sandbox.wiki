@@ -138,7 +138,7 @@ local bool: result = sound.setPan(
 ```lua
 local bool: result = sound.setMixInputLevels(
   userdata: sound*,
-  table: levels
+  table: level
 )
 ```
 
@@ -149,6 +149,17 @@ local bool: result = sound.setMixInputLevels(
 ```lua
 local bool: result = sound.setMixOutputLevels(
   userdata: sound*,
-  table: levels
+  table: level
+)
+```
+
+---
+
+### ━ sound.setMixMatrix()
+##### @Objective: Sets sound's mix output levels.
+```lua
+local bool: result = sound.setMixMatrix(
+  userdata: sound*,
+  table: matrix
 )
 ```
