@@ -245,7 +245,7 @@ setting: {
 ---
 
 ### ━ sound.set3DConeOrientation()
-##### @Objective: Sets sound's 3D cone settings.
+##### @Objective: Sets sound's 3D cone orientation.
 ```lua
 local bool: result = sound.set3DConeOrientation(
   userdata: sound*,
