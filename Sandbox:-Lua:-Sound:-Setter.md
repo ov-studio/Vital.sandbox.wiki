@@ -155,7 +155,7 @@ local bool: result = sound.setMixOutputLevels(
   table: level
 )
 
---Note: level table must be strictly in the below attached format
+--Note: level table must be strictly in the format as indicated below:
 level: {
   float: frontLeft = 0,
   float: frontRight = 0,
@@ -177,4 +177,12 @@ local bool: result = sound.setMixMatrix(
   userdata: sound*,
   table: matrix
 )
+
+--Note: level table must be a 2D array of any size consisting float values
+matrix: {
+  {0, 0, 0, 0, ...},
+  {0, 0, 0, 0, ...},
+  {0, 0, 0, 0, ...},
+  ...
+}
 ```
