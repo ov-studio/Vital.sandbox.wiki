@@ -49,8 +49,8 @@ local bool: result = sound.setLoopCount(
 ```lua
 local bool: result = sound.setLoopPoint(
   userdata: sound*,
-  int: startPoint,
-  int: endPoint
+  int: startTick,
+  int: endTick
 )
 ```
 
@@ -61,7 +61,7 @@ local bool: result = sound.setLoopPoint(
 ```lua
 local bool: result = sound.setPitch(
   userdata: sound*,
-  int: value,
+  int: value
 )
 ```
 
@@ -72,7 +72,7 @@ local bool: result = sound.setPitch(
 ```lua
 local bool: result = sound.setFrequency(
   userdata: sound*,
-  int: value,
+  int: value
 )
 ```
 
@@ -83,6 +83,6 @@ local bool: result = sound.setFrequency(
 ```lua
 local bool: result = sound.setVolume(
   userdata: sound*,
-  int: value,
+  int: value
 )
 ```
