@@ -134,7 +134,7 @@ local bool: result = sound.setPan(
 ---
 
 ### ━ sound.setMixInputLevels()
-##### @Objective: Sets sound's pan.
+##### @Objective: Sets sound's mix input levels.
 ```lua
 local bool: result = sound.setMixInputLevels(
   userdata: sound*,
