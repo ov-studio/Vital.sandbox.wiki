@@ -154,6 +154,18 @@ local bool: result = sound.setMixOutputLevels(
   userdata: sound*,
   table: level
 )
+
+--Note: level table must be strictly in the below attached format
+level: {
+  float: frontLeft,
+  float: frontRight,
+  float: center,
+  float: lowFrequency,
+  float: surroundLeft,
+  float: surroundRight,
+  float: backLeft,
+  float: backRight
+}
 ```
 
 ---
