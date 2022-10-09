@@ -119,3 +119,14 @@ local bool: result = sound.setPosition(
   int: position
 )
 ```
+
+---
+
+### ━ sound.setPan()
+##### @Objective: Sets sound's pan.
+```lua
+local bool: result = sound.setPan(
+  userdata: sound*,
+  int: value
+)
+```
