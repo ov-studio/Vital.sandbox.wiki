@@ -38,7 +38,7 @@ local bool: result = sound.play(
 
 ---
 
-### ━ sound.play() (Shared)
+### ━ sound.stop() (Shared)
 ##### @Objective: Stops an existing sound entity.
 ```lua
 local bool: result = sound.stop(
