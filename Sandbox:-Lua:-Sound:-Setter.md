@@ -198,7 +198,6 @@ local bool: result = sound.set3D(
 )
 ```
 
-
 ---
 
 ### ━ sound.set3DAttributes()
@@ -222,5 +221,23 @@ velocity: {
   float: x = 0,
   float: y = 0,
   float: z = 0
+}
+```
+
+---
+
+### ━ sound.set3DConeSettings()
+##### @Objective: Sets sound's 3D attributes.
+```lua
+local bool: result = sound.set3DConeSettings(
+  userdata: sound*,
+  table: settings
+)
+
+--Note: position table must be strictly in the format as indicated below:
+settings: {
+  float: insideAngle = 0,
+  float: outsideAngle = 0,
+  float: outsideVolume = 0
 }
 ```
