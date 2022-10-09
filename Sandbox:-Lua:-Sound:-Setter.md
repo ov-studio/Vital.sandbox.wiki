@@ -86,3 +86,14 @@ local bool: result = sound.setVolume(
   int: value
 )
 ```
+
+---
+
+### ━ sound.setVolumeRamped()
+##### @Objective: Sets sound's volume's ramp state.
+```lua
+local bool: result = sound.setVolumeRamped(
+  userdata: sound*,
+  bool: state
+)
+```
