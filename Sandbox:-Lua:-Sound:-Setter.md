@@ -108,3 +108,14 @@ local bool: result = sound.setMuted(
   bool: state
 )
 ```
+
+---
+
+### ━ sound.setPosition()
+##### @Objective: Sets sound's playback position.
+```lua
+local bool: result = sound.setPosition(
+  userdata: sound*,
+  int: position
+)
+```
