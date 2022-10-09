@@ -12,7 +12,7 @@ local bool: result = sound.setPriority(
 ---
 
 ### ━ sound.setPaused()
-##### @Objective: Sets sound's paused state.
+##### @Objective: Sets sound's pause state.
 ```lua
 local bool: result = sound.setPaused(
   userdata: sound*,
@@ -23,7 +23,7 @@ local bool: result = sound.setPaused(
 ---
 
 ### ━ sound.setLooped()
-##### @Objective: Sets sound's looped state.
+##### @Objective: Sets sound's loop state.
 ```lua
 local bool: result = sound.setLooped(
   userdata: sound*,
