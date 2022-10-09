@@ -138,6 +138,6 @@ local bool: result = sound.setPan(
 ```lua
 local bool: result = sound.setMixInputLevels(
   userdata: sound*,
-  table: level
+  table: levels
 )
 ```
