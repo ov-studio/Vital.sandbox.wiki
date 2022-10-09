@@ -116,7 +116,7 @@ local bool: result = sound.setMuted(
 ```lua
 local bool: result = sound.setPosition(
   userdata: sound*,
-  int: position
+  int: positionTick
 )
 ```
 
