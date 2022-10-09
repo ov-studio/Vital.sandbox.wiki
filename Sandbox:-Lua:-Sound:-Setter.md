@@ -30,3 +30,26 @@ local bool: result = sound.setLooped(
   bool: state
 )
 ```
+
+---
+
+### ━ sound.setLoopCount()
+##### @Objective: Sets sound's loop count.
+```lua
+local bool: result = sound.setLoopCount(
+  userdata: sound*,
+  int: value
+)
+```
+
+---
+
+### ━ sound.setLoopPoint()
+##### @Objective: Sets sound's loop point.
+```lua
+local bool: result = sound.setLoopPoint(
+  userdata: sound*,
+  int: start,
+  int: end
+)
+```
