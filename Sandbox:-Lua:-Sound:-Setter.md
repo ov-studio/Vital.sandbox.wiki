@@ -141,3 +141,14 @@ local bool: result = sound.setMixInputLevels(
   table: levels
 )
 ```
+
+---
+
+### ━ sound.setMixOutputLevels()
+##### @Objective: Sets sound's mix output levels.
+```lua
+local bool: result = sound.setMixOutputLevels(
+  userdata: sound*,
+  table: levels
+)
+```
