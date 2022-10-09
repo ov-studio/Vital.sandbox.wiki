@@ -140,6 +140,9 @@ local bool: result = sound.setMixInputLevels(
   userdata: sound*,
   table: level
 )
+
+--Note: level table must be an array of any size consisting numeric values
+level: {1, 2, 3, 4, ...}
 ```
 
 ---
