@@ -26,6 +26,26 @@ local bool: result = sound.destroy(
 )
 ```
 
+---
+
+### ━ sound.play() (Shared)
+##### @Objective: Plays an existing sound entity.
+```lua
+local bool: result = sound.play(
+  userdata: sound*
+)
+```
+
+---
+
+### ━ sound.play() (Shared)
+##### @Objective: Stops an existing sound entity.
+```lua
+local bool: result = sound.stop(
+  userdata: sound*
+)
+```
+
 ## ━ API Categories
 
 - [**Checker**](https://github.com/ov-studio/Vital.sandbox/wiki/Sandbox:-Lua:-Sound:-Checker)
