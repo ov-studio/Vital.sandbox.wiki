@@ -186,3 +186,14 @@ matrix: {
   ...
 }
 ```
+
+---
+
+### ━ sound.set3D()
+##### @Objective: Sets sound's 3D state.
+```lua
+local bool: result = sound.set3D(
+  userdata: sound*,
+  bool: state
+)
+```
