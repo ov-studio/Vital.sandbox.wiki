@@ -49,7 +49,7 @@ local bool: result = sound.setLoopCount(
 ```lua
 local bool: result = sound.setLoopPoint(
   userdata: sound*,
-  int: start,
-  int: end
+  int: startPoint,
+  int: endPoint
 )
 ```
