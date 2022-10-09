@@ -241,3 +241,21 @@ setting: {
   float: outsideVolume = 0
 }
 ```
+
+---
+
+### ━ sound.set3DConeOrientation()
+##### @Objective: Sets sound's 3D cone settings.
+```lua
+local bool: result = sound.set3DConeOrientation(
+  userdata: sound*,
+  table: orientation
+)
+
+--Note: orientation table must be strictly in the format as indicated below:
+orientation: {
+  float: x = 0,
+  float: y = 0,
+  float: z = 0
+}
+```
