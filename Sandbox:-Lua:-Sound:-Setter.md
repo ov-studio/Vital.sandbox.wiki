@@ -227,15 +227,15 @@ velocity: {
 ---
 
 ### ━ sound.set3DConeSettings()
-##### @Objective: Sets sound's 3D attributes.
+##### @Objective: Sets sound's 3D cone settings.
 ```lua
 local bool: result = sound.set3DConeSettings(
   userdata: sound*,
-  table: settings
+  table: setting
 )
 
---Note: position table must be strictly in the format as indicated below:
-settings: {
+--Note: setting table must be strictly in the format as indicated below:
+setting: {
   float: insideAngle = 0,
   float: outsideAngle = 0,
   float: outsideVolume = 0
