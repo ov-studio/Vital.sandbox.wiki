@@ -61,7 +61,7 @@ local bool: result = sound.setLoopPoint(
 ```lua
 local bool: result = sound.setPitch(
   userdata: sound*,
-  int: value
+  float: value
 )
 ```
 
@@ -72,7 +72,7 @@ local bool: result = sound.setPitch(
 ```lua
 local bool: result = sound.setFrequency(
   userdata: sound*,
-  int: value
+  float: value
 )
 ```
 
@@ -83,7 +83,7 @@ local bool: result = sound.setFrequency(
 ```lua
 local bool: result = sound.setVolume(
   userdata: sound*,
-  int: value
+  float: value
 )
 ```
 
@@ -127,7 +127,7 @@ local bool: result = sound.setPosition(
 ```lua
 local bool: result = sound.setPan(
   userdata: sound*,
-  int: value
+  float: value
 )
 ```
 
@@ -141,8 +141,8 @@ local bool: result = sound.setMixInputLevels(
   table: level
 )
 
---Note: level table must be an array of any size consisting numeric values
-level: {1, 2, 3, 4, ...}
+--Note: level table must be an array of any size consisting float values
+level: {0, 0, 0, 0, ...}
 ```
 
 ---
