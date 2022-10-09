@@ -259,3 +259,21 @@ orientation: {
   float: z = 0
 }
 ```
+
+---
+
+### ━ sound.set3DDistanceFilter()
+##### @Objective: Sets sound's 3D distance filter.
+```lua
+local bool: result = sound.set3DDistanceFilter(
+  userdata: sound*,
+  bool: enable,
+  table: filter
+)
+
+--Note: filter table must be strictly in the format as indicated below:
+filter: {
+  float: customLevel = 0,
+  float: centerFrequency = 0
+}
+```
