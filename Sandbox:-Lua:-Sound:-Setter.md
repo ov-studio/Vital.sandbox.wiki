@@ -157,14 +157,14 @@ local bool: result = sound.setMixOutputLevels(
 
 --Note: level table must be strictly in the below attached format
 level: {
-  float: frontLeft,
-  float: frontRight,
-  float: center,
-  float: lowFrequency,
-  float: surroundLeft,
-  float: surroundRight,
-  float: backLeft,
-  float: backRight
+  float: frontLeft = 0,
+  float: frontRight = 0,
+  float: center = 0,
+  float: lowFrequency = 0,
+  float: surroundLeft = 0,
+  float: surroundRight = 0,
+  float: backLeft = 0,
+  float: backRight = 0
 }
 ```
 
