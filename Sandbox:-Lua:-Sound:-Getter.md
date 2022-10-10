@@ -61,7 +61,7 @@ local float: value = sound.getVolume(
 ---
 
 ### ━ sound.getAudibility()
-##### @Objective: Sets sound's audibility.
+##### @Objective: Retrieves sound's audibility.
 ```lua
 local float: value = sound.getAudibility(
   userdata: sound*
@@ -70,23 +70,11 @@ local float: value = sound.getAudibility(
 
 ---
 
-### ━ sound.setMuted()
-##### @Objective: Sets sound's mute state.
+### ━ sound.getPosition()
+##### @Objective: Retrieves sound's playback position.
 ```lua
-local bool: result = sound.setMuted(
-  userdata: sound*,
-  bool: state
-)
-```
-
----
-
-### ━ sound.setPosition()
-##### @Objective: Sets sound's playback position.
-```lua
-local bool: result = sound.setPosition(
-  userdata: sound*,
-  int: positionTick
+local int: positionTick = sound.getPosition(
+  userdata: sound*
 )
 ```
 
