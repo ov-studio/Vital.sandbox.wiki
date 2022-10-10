@@ -159,7 +159,7 @@ orientation: {
 ### ━ sound.get3DDistanceFilter()
 ##### @Objective: Retrieves sound's 3D distance filter.
 ```lua
-local bool: enable, table: filter = sound.get3DDistanceFilter(
+local bool: isEnabled, table: filter = sound.get3DDistanceFilter(
   userdata: sound*
 )
 
