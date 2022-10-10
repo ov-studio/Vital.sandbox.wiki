@@ -33,7 +33,7 @@ local int: startTick, int: endTick = sound.getLoopPoint(
 ### ━ sound.getPitch()
 ##### @Objective: Retrieves sound's pitch.
 ```lua
-local float: value = sound.getPitch(
+local float: result = sound.getPitch(
   userdata: sound*
 )
 ```
@@ -43,7 +43,7 @@ local float: value = sound.getPitch(
 ### ━ sound.getFrequency()
 ##### @Objective: Retrieves sound's frequency.
 ```lua
-local float: value = sound.getFrequency(
+local float: result = sound.getFrequency(
   userdata: sound*
 )
 ```
@@ -53,7 +53,7 @@ local float: value = sound.getFrequency(
 ### ━ sound.getVolume()
 ##### @Objective: Retrieves sound's volume.
 ```lua
-local float: value = sound.getVolume(
+local float: result = sound.getVolume(
   userdata: sound*
 )
 ```
@@ -63,7 +63,7 @@ local float: value = sound.getVolume(
 ### ━ sound.getAudibility()
 ##### @Objective: Retrieves sound's audibility.
 ```lua
-local float: value = sound.getAudibility(
+local float: result = sound.getAudibility(
   userdata: sound*
 )
 ```
@@ -175,7 +175,7 @@ filter: {
 ### ━ sound.get3DDopplerLevel()
 ##### @Objective: Retrieves sound's 3D doppler level.
 ```lua
-local float: value = sound.get3DDopplerLevel(
+local float: result = sound.get3DDopplerLevel(
   userdata: sound*
 )
 ```
@@ -185,7 +185,7 @@ local float: value = sound.get3DDopplerLevel(
 ### ━ sound.get3DLevel()
 ##### @Objective: Retrieves sound's 3D level.
 ```lua
-local float: value = sound.get3DLevel(
+local float: result = sound.get3DLevel(
   userdata: sound*
 )
 ```
@@ -221,7 +221,7 @@ occlusion: {
 ### ━ sound.get3DSpread()
 ##### @Objective: Retrieves sound's 3D spread.
 ```lua
-local float: value = sound.get3DSpread(
+local float: result = sound.get3DSpread(
   userdata: sound*
 )
 ```
