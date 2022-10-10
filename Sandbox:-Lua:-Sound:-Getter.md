@@ -105,14 +105,14 @@ local table: position, table: velocity = sound.get3DAttributes(
   userdata: sound*
 )
 
---Note: position table's format is depicted below:
+--Note: position table's format is as depicted below:
 position: {
   float: x = 0,
   float: y = 0,
   float: z = 0
 }
 
---Note: velocity table's format is depicted below:
+--Note: velocity table's format is as depicted below:
 velocity: {
   float: x = 0,
   float: y = 0,
@@ -129,7 +129,7 @@ local table: setting = sound.get3DConeSettings(
   userdata: sound*
 )
 
---Note: setting table's format is depicted below:
+--Note: setting table's format is as depicted below:
 setting: {
   float: insideAngle = 0,
   float: outsideAngle = 0,
@@ -146,7 +146,7 @@ local table: orientation = sound.get3DConeOrientation(
   userdata: sound*
 )
 
---Note: orientation table's format is depicted below:
+--Note: orientation table's format is as depicted below:
 orientation: {
   float: x = 0,
   float: y = 0,
@@ -163,7 +163,7 @@ local bool: enable, table: filter = sound.get3DDistanceFilter(
   userdata: sound*
 )
 
---Note: filter table's format is depicted below:
+--Note: filter table's format is as depicted below:
 filter: {
   float: customLevel = 0,
   float: centerFrequency = 0
@@ -209,7 +209,7 @@ local table: occlusion = sound.get3DOcclusion(
   userdata: sound*
 )
 
---Note: occlusion table's format is depicted below:
+--Note: occlusion table's format is as depicted below:
 occlusion: {
   float: directOcclusion = 0,
   float: reverbOcclusion = 0
