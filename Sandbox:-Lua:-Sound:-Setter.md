@@ -281,7 +281,7 @@ filter: {
 ---
 
 ### ━ sound.set3DDopplerLevel()
-##### @Objective: Sets sound's doppler level.
+##### @Objective: Sets sound's 3D doppler level.
 ```lua
 local bool: result = sound.set3DDopplerLevel(
   userdata: sound*,
@@ -292,7 +292,7 @@ local bool: result = sound.set3DDopplerLevel(
 ---
 
 ### ━ sound.set3DLevel()
-##### @Objective: Sets sound's level.
+##### @Objective: Sets sound's 3D level.
 ```lua
 local bool: result = sound.set3DLevel(
   userdata: sound*,
@@ -303,11 +303,28 @@ local bool: result = sound.set3DLevel(
 ---
 
 ### ━ sound.set3DRange()
-##### @Objective: Sets sound's level.
+##### @Objective: Sets sound's 3D range.
 ```lua
 local bool: result = sound.set3DRange(
   userdata: sound*,
   float: minDistance,
   float: maxDistance
 )
+```
+
+---
+
+### ━ sound.set3DOcclusion()
+##### @Objective: Sets sound's 3D occlusion.
+```lua
+local bool: result = sound.set3DOcclusion(
+  userdata: sound*,
+  table: occlusion
+)
+
+--Note: occlusion table must be strictly in the format as indicated below:
+occlusion: {
+  float: directOcclusion = 0,
+  float: reverbOcclusion = 0
+}
 ```
