@@ -155,7 +155,7 @@ local bool: result = sound.setMixOutputLevels(
   table: level
 )
 
---Note: level table must be strictly in the format as indicated below:
+--Note: level table must be strictly in the format as depicted below:
 level: {
   float: frontLeft = 0,
   float: frontRight = 0,
@@ -209,14 +209,14 @@ local bool: result = sound.set3DAttributes(
   table: velocity
 )
 
---Note: position table must be strictly in the format as indicated below:
+--Note: position table must be strictly in the format as depicted below:
 position: {
   float: x = 0,
   float: y = 0,
   float: z = 0
 }
 
---Note: velocity table must be strictly in the format as indicated below:
+--Note: velocity table must be strictly in the format as depicted below:
 velocity: {
   float: x = 0,
   float: y = 0,
@@ -234,7 +234,7 @@ local bool: result = sound.set3DConeSettings(
   table: setting
 )
 
---Note: setting table must be strictly in the format as indicated below:
+--Note: setting table must be strictly in the format as depicted below:
 setting: {
   float: insideAngle = 0,
   float: outsideAngle = 0,
@@ -252,7 +252,7 @@ local bool: result = sound.set3DConeOrientation(
   table: orientation
 )
 
---Note: orientation table must be strictly in the format as indicated below:
+--Note: orientation table must be strictly in the format as depicted below:
 orientation: {
   float: x = 0,
   float: y = 0,
@@ -271,7 +271,7 @@ local bool: result = sound.set3DDistanceFilter(
   table: filter
 )
 
---Note: filter table must be strictly in the format as indicated below:
+--Note: filter table must be strictly in the format as depicted below:
 filter: {
   float: customLevel = 0,
   float: centerFrequency = 0
@@ -322,7 +322,7 @@ local bool: result = sound.set3DOcclusion(
   table: occlusion
 )
 
---Note: occlusion table must be strictly in the format as indicated below:
+--Note: occlusion table must be strictly in the format as depicted below:
 occlusion: {
   float: directOcclusion = 0,
   float: reverbOcclusion = 0
