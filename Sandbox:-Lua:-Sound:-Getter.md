@@ -1,56 +1,30 @@
 ## ━ APIs
 
-### ━ sound.setPriority()
-##### @Objective: Sets sound's priority.
+### ━ sound.getPriority()
+##### @Objective: Retrieves sound's priority.
 ```lua
-local bool: result = sound.setPriority(
-  userdata: sound*,
-  int: value
+local int: value = sound.getPriority(
+  userdata: sound*
 )
 ```
 
 ---
 
-### ━ sound.setPaused()
-##### @Objective: Sets sound's pause state.
+### ━ sound.getLoopCount()
+##### @Objective: Retrieves sound's loop count.
 ```lua
-local bool: result = sound.setPaused(
+local bool: value = sound.getLoopCount(
   userdata: sound*,
-  bool: state
 )
 ```
 
 ---
 
-### ━ sound.setLooped()
-##### @Objective: Sets sound's loop state.
-```lua
-local bool: result = sound.setLooped(
-  userdata: sound*,
-  bool: state
-)
-```
-
----
-
-### ━ sound.setLoopCount()
-##### @Objective: Sets sound's loop count.
-```lua
-local bool: result = sound.setLoopCount(
-  userdata: sound*,
-  int: value
-)
-```
-
----
-
-### ━ sound.setLoopPoint()
+### ━ sound.getLoopPoint()
 ##### @Objective: Sets sound's loop point.
 ```lua
-local bool: result = sound.setLoopPoint(
-  userdata: sound*,
-  int: startTick,
-  int: endTick
+local int: startTick, int: endTick = sound.getLoopPoint(
+  userdata: sound*
 )
 ```
 
