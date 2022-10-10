@@ -3,7 +3,7 @@
 ### ━ sound.getPriority()
 ##### @Objective: Retrieves sound's priority.
 ```lua
-local int: value = sound.getPriority(
+local int: result = sound.getPriority(
   userdata: sound*
 )
 ```
