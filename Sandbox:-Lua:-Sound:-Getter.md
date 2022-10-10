@@ -50,12 +50,11 @@ local float: value = sound.getFrequency(
 
 ---
 
-### ━ sound.setVolume()
-##### @Objective: Sets sound's volume.
+### ━ sound.getVolume()
+##### @Objective: Retrieves sound's volume.
 ```lua
-local bool: result = sound.setVolume(
-  userdata: sound*,
-  float: value
+local float: value = sound.getVolume(
+  userdata: sound*
 )
 ```
 
