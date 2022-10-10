@@ -281,9 +281,20 @@ filter: {
 ---
 
 ### ━ sound.set3DDopplerLevel()
-##### @Objective: Sets sound's dopper level.
+##### @Objective: Sets sound's doppler level.
 ```lua
 local bool: result = sound.set3DDopplerLevel(
+  userdata: sound*,
+  float: value
+)
+```
+
+---
+
+### ━ sound.set3DLevel()
+##### @Objective: Sets sound's level.
+```lua
+local bool: result = sound.set3DLevel(
   userdata: sound*,
   float: value
 )
