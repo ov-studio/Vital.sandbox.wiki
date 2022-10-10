@@ -3,7 +3,7 @@
 ### ━ sound.isPlaying()
 ##### @Objective: Verifies whether the sound's playing.
 ```lua
-local bool: state = sound.isPlaying(
+local bool: result = sound.isPlaying(
   userdata: sound*
 )
 ```
@@ -13,7 +13,7 @@ local bool: state = sound.isPlaying(
 ### ━ sound.isPaused()
 ##### @Objective: Verifies whether the sound's paused.
 ```lua
-local bool: state = sound.isPaused(
+local bool: result = sound.isPaused(
   userdata: sound*
 )
 ```
@@ -23,7 +23,7 @@ local bool: state = sound.isPaused(
 ### ━ sound.isLooped()
 ##### @Objective: Verifies whether the sound's looped.
 ```lua
-local bool: state = sound.isLooped(
+local bool: result = sound.isLooped(
   userdata: sound*
 )
 ```
@@ -33,7 +33,7 @@ local bool: state = sound.isLooped(
 ### ━ sound.isVolumeRamped()
 ##### @Objective: Verifies whether the sound's volume is ramped.
 ```lua
-local bool: state = sound.isVolumeRamped(
+local bool: result = sound.isVolumeRamped(
   userdata: sound*
 )
 ```
@@ -43,7 +43,7 @@ local bool: state = sound.isVolumeRamped(
 ### ━ sound.isMuted()
 ##### @Objective: Verifies whether the sound's muted.
 ```lua
-local bool: state = sound.isMuted(
+local bool: result = sound.isMuted(
   userdata: sound*
 )
 ```
@@ -53,7 +53,7 @@ local bool: state = sound.isMuted(
 ### ━ sound.is3D()
 ##### @Objective: Verifies whether the sound's in 3D mode.
 ```lua
-local bool: state = sound.is3D(
+local bool: result = sound.is3D(
   userdata: sound*
 )
 ```
