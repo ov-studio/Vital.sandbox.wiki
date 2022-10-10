@@ -21,7 +21,7 @@ local bool: value = sound.getLoopCount(
 ---
 
 ### ━ sound.getLoopPoint()
-##### @Objective: Sets sound's loop point.
+##### @Objective: Retrieves sound's loop point.
 ```lua
 local int: startTick, int: endTick = sound.getLoopPoint(
   userdata: sound*
@@ -30,23 +30,21 @@ local int: startTick, int: endTick = sound.getLoopPoint(
 
 ---
 
-### ━ sound.setPitch()
-##### @Objective: Sets sound's pitch.
+### ━ sound.getPitch()
+##### @Objective: Retrieves sound's pitch.
 ```lua
-local bool: result = sound.setPitch(
-  userdata: sound*,
-  float: value
+local float: value = sound.getPitch(
+  userdata: sound*
 )
 ```
 
 ---
 
-### ━ sound.setFrequency()
-##### @Objective: Sets sound's frequency.
+### ━ sound.getFrequency()
+##### @Objective: Retrieves sound's frequency.
 ```lua
-local bool: result = sound.setFrequency(
-  userdata: sound*,
-  float: value
+local float: value = sound.getFrequency(
+  userdata: sound*
 )
 ```
 
