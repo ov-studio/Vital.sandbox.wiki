@@ -98,34 +98,21 @@ matrix: {
 
 ---
 
-### ━ sound.set3D()
-##### @Objective: Sets sound's 3D state.
+### ━ sound.get3DAttributes()
+##### @Objective: Retrieves sound's 3D attributes.
 ```lua
-local bool: result = sound.set3D(
-  userdata: sound*,
-  bool: state
-)
-```
-
----
-
-### ━ sound.set3DAttributes()
-##### @Objective: Sets sound's 3D attributes.
-```lua
-local bool: result = sound.set3DAttributes(
-  userdata: sound*,
-  table: position,
-  table: velocity
+local table: position, table: velocity = sound.get3DAttributes(
+  userdata: sound*
 )
 
---Note: position table must be strictly in the format as indicated below:
+--Note: position table's format is depicted below:
 position: {
   float: x = 0,
   float: y = 0,
   float: z = 0
 }
 
---Note: velocity table must be strictly in the format as indicated below:
+--Note: velocity table's format is depicted below:
 velocity: {
   float: x = 0,
   float: y = 0,
