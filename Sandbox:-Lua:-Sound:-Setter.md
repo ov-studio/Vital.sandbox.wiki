@@ -328,3 +328,14 @@ occlusion: {
   float: reverbOcclusion = 0
 }
 ```
+
+---
+
+### ━ sound.set3DSpread()
+##### @Objective: Sets sound's 3D spread.
+```lua
+local bool: result = sound.set3DSpread(
+  userdata: sound*,
+  float: value
+)
+```
