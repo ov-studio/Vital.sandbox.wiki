@@ -277,3 +277,14 @@ filter: {
   float: centerFrequency = 0
 }
 ```
+
+---
+
+### ━ sound.set3DDopplerLevel()
+##### @Objective: Sets sound's dopper level.
+```lua
+local bool: result = sound.set3DDopplerLevel(
+  userdata: sound*,
+  float: value
+)
+```
