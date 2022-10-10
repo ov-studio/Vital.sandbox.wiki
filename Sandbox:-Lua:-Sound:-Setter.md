@@ -267,7 +267,7 @@ orientation: {
 ```lua
 local bool: result = sound.set3DDistanceFilter(
   userdata: sound*,
-  bool: enable,
+  bool: isEnabled,
   table: filter
 )
 
