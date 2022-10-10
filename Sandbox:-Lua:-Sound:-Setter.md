@@ -3,7 +3,7 @@
 ### ━ sound.setPriority()
 ##### @Objective: Sets sound's priority.
 ```lua
-local bool: state = sound.setPriority(
+local bool: result = sound.setPriority(
   userdata: sound*,
   int: value
 )
@@ -14,9 +14,9 @@ local bool: state = sound.setPriority(
 ### ━ sound.setPaused()
 ##### @Objective: Sets sound's pause state.
 ```lua
-local bool: state = sound.setPaused(
+local bool: result = sound.setPaused(
   userdata: sound*,
-  bool: state
+  bool: result
 )
 ```
 
@@ -25,9 +25,9 @@ local bool: state = sound.setPaused(
 ### ━ sound.setLooped()
 ##### @Objective: Sets sound's loop state.
 ```lua
-local bool: state = sound.setLooped(
+local bool: result = sound.setLooped(
   userdata: sound*,
-  bool: state
+  bool: result
 )
 ```
 
@@ -36,7 +36,7 @@ local bool: state = sound.setLooped(
 ### ━ sound.setLoopCount()
 ##### @Objective: Sets sound's loop count.
 ```lua
-local bool: state = sound.setLoopCount(
+local bool: result = sound.setLoopCount(
   userdata: sound*,
   int: value
 )
@@ -47,7 +47,7 @@ local bool: state = sound.setLoopCount(
 ### ━ sound.setLoopPoint()
 ##### @Objective: Sets sound's loop point.
 ```lua
-local bool: state = sound.setLoopPoint(
+local bool: result = sound.setLoopPoint(
   userdata: sound*,
   int: startTick,
   int: endTick
@@ -59,7 +59,7 @@ local bool: state = sound.setLoopPoint(
 ### ━ sound.setPitch()
 ##### @Objective: Sets sound's pitch.
 ```lua
-local bool: state = sound.setPitch(
+local bool: result = sound.setPitch(
   userdata: sound*,
   float: value
 )
@@ -70,7 +70,7 @@ local bool: state = sound.setPitch(
 ### ━ sound.setFrequency()
 ##### @Objective: Sets sound's frequency.
 ```lua
-local bool: state = sound.setFrequency(
+local bool: result = sound.setFrequency(
   userdata: sound*,
   float: value
 )
@@ -81,7 +81,7 @@ local bool: state = sound.setFrequency(
 ### ━ sound.setVolume()
 ##### @Objective: Sets sound's volume.
 ```lua
-local bool: state = sound.setVolume(
+local bool: result = sound.setVolume(
   userdata: sound*,
   float: value
 )
@@ -92,9 +92,9 @@ local bool: state = sound.setVolume(
 ### ━ sound.setVolumeRamped()
 ##### @Objective: Sets sound's volume's ramp state.
 ```lua
-local bool: state = sound.setVolumeRamped(
+local bool: result = sound.setVolumeRamped(
   userdata: sound*,
-  bool: state
+  bool: result
 )
 ```
 
@@ -103,9 +103,9 @@ local bool: state = sound.setVolumeRamped(
 ### ━ sound.setMuted()
 ##### @Objective: Sets sound's mute state.
 ```lua
-local bool: state = sound.setMuted(
+local bool: result = sound.setMuted(
   userdata: sound*,
-  bool: state
+  bool: result
 )
 ```
 
@@ -114,7 +114,7 @@ local bool: state = sound.setMuted(
 ### ━ sound.setPosition()
 ##### @Objective: Sets sound's playback position.
 ```lua
-local bool: state = sound.setPosition(
+local bool: result = sound.setPosition(
   userdata: sound*,
   int: positionTick
 )
@@ -125,7 +125,7 @@ local bool: state = sound.setPosition(
 ### ━ sound.setPan()
 ##### @Objective: Sets sound's pan.
 ```lua
-local bool: state = sound.setPan(
+local bool: result = sound.setPan(
   userdata: sound*,
   float: value
 )
@@ -136,7 +136,7 @@ local bool: state = sound.setPan(
 ### ━ sound.setMixInputLevels()
 ##### @Objective: Sets sound's mix input levels.
 ```lua
-local bool: state = sound.setMixInputLevels(
+local bool: result = sound.setMixInputLevels(
   userdata: sound*,
   table: level
 )
@@ -150,7 +150,7 @@ level: {0, 0, 0, 0, ...}
 ### ━ sound.setMixOutputLevels()
 ##### @Objective: Sets sound's mix output levels.
 ```lua
-local bool: state = sound.setMixOutputLevels(
+local bool: result = sound.setMixOutputLevels(
   userdata: sound*,
   table: level
 )
@@ -173,7 +173,7 @@ level: {
 ### ━ sound.setMixMatrix()
 ##### @Objective: Sets sound's mix matrix.
 ```lua
-local bool: state = sound.setMixMatrix(
+local bool: result = sound.setMixMatrix(
   userdata: sound*,
   table: matrix
 )
@@ -192,9 +192,9 @@ matrix: {
 ### ━ sound.set3D()
 ##### @Objective: Sets sound's 3D state.
 ```lua
-local bool: state = sound.set3D(
+local bool: result = sound.set3D(
   userdata: sound*,
-  bool: state
+  bool: result
 )
 ```
 
@@ -203,7 +203,7 @@ local bool: state = sound.set3D(
 ### ━ sound.set3DAttributes()
 ##### @Objective: Sets sound's 3D attributes.
 ```lua
-local bool: state = sound.set3DAttributes(
+local bool: result = sound.set3DAttributes(
   userdata: sound*,
   table: position,
   table: velocity
@@ -229,7 +229,7 @@ velocity: {
 ### ━ sound.set3DConeSettings()
 ##### @Objective: Sets sound's 3D cone settings.
 ```lua
-local bool: state = sound.set3DConeSettings(
+local bool: result = sound.set3DConeSettings(
   userdata: sound*,
   table: setting
 )
@@ -247,7 +247,7 @@ setting: {
 ### ━ sound.set3DConeOrientation()
 ##### @Objective: Sets sound's 3D cone orientation.
 ```lua
-local bool: state = sound.set3DConeOrientation(
+local bool: result = sound.set3DConeOrientation(
   userdata: sound*,
   table: orientation
 )
@@ -265,7 +265,7 @@ orientation: {
 ### ━ sound.set3DDistanceFilter()
 ##### @Objective: Sets sound's 3D distance filter.
 ```lua
-local bool: state = sound.set3DDistanceFilter(
+local bool: result = sound.set3DDistanceFilter(
   userdata: sound*,
   bool: enable,
   table: filter
@@ -283,7 +283,7 @@ filter: {
 ### ━ sound.set3DDopplerLevel()
 ##### @Objective: Sets sound's 3D doppler level.
 ```lua
-local bool: state = sound.set3DDopplerLevel(
+local bool: result = sound.set3DDopplerLevel(
   userdata: sound*,
   float: value
 )
@@ -294,7 +294,7 @@ local bool: state = sound.set3DDopplerLevel(
 ### ━ sound.set3DLevel()
 ##### @Objective: Sets sound's 3D level.
 ```lua
-local bool: state = sound.set3DLevel(
+local bool: result = sound.set3DLevel(
   userdata: sound*,
   float: value
 )
@@ -305,7 +305,7 @@ local bool: state = sound.set3DLevel(
 ### ━ sound.set3DRange()
 ##### @Objective: Sets sound's 3D range.
 ```lua
-local bool: state = sound.set3DRange(
+local bool: result = sound.set3DRange(
   userdata: sound*,
   float: minDistance,
   float: maxDistance
@@ -317,7 +317,7 @@ local bool: state = sound.set3DRange(
 ### ━ sound.set3DOcclusion()
 ##### @Objective: Sets sound's 3D occlusion.
 ```lua
-local bool: state = sound.set3DOcclusion(
+local bool: result = sound.set3DOcclusion(
   userdata: sound*,
   table: occlusion
 )
@@ -334,7 +334,7 @@ occlusion: {
 ### ━ sound.set3DSpread()
 ##### @Objective: Sets sound's 3D spread.
 ```lua
-local bool: state = sound.set3DSpread(
+local bool: result = sound.set3DSpread(
   userdata: sound*,
   float: value
 )
