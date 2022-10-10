@@ -60,12 +60,11 @@ local float: value = sound.getVolume(
 
 ---
 
-### ━ sound.setVolumeRamped()
-##### @Objective: Sets sound's volume's ramp state.
+### ━ sound.getAudibility()
+##### @Objective: Sets sound's audibility.
 ```lua
-local bool: result = sound.setVolumeRamped(
-  userdata: sound*,
-  bool: state
+local float: value = sound.getAudibility(
+  userdata: sound*
 )
 ```
 
