@@ -80,15 +80,14 @@ local int: positionTick = sound.getPosition(
 
 ---
 
-### ━ sound.setMixMatrix()
-##### @Objective: Sets sound's mix output levels.
+### ━ sound.getMixMatrix()
+##### @Objective: Retrieves sound's mix matrix.
 ```lua
-local bool: result = sound.setMixMatrix(
-  userdata: sound*,
-  table: matrix
+local table: matrix = sound.getMixMatrix(
+  userdata: sound*
 )
 
---Note: matrix table must be a 2D array of any size consisting float values
+--Note: matrix table is a 2D array of any size consisting float values
 matrix: {
   {0, 0, 0, 0, ...},
   {0, 0, 0, 0, ...},
