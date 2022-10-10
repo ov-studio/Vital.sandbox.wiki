@@ -218,11 +218,10 @@ occlusion: {
 
 ---
 
-### ━ sound.set3DSpread()
+### ━ sound.get3DSpread()
 ##### @Objective: Sets sound's 3D spread.
 ```lua
-local bool: result = sound.set3DSpread(
-  userdata: sound*,
-  float: value
+local float: value = sound.get3DSpread(
+  userdata: sound*
 )
 ```
