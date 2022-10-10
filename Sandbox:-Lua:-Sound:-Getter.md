@@ -122,15 +122,14 @@ velocity: {
 
 ---
 
-### ━ sound.set3DConeSettings()
-##### @Objective: Sets sound's 3D cone settings.
+### ━ sound.get3DConeSettings()
+##### @Objective: Retrieves sound's 3D cone settings.
 ```lua
-local bool: result = sound.set3DConeSettings(
-  userdata: sound*,
-  table: setting
+local table: setting = sound.get3DConeSettings(
+  userdata: sound*
 )
 
---Note: setting table must be strictly in the format as indicated below:
+--Note: setting table's format is depicted below:
 setting: {
   float: insideAngle = 0,
   float: outsideAngle = 0,
@@ -140,15 +139,14 @@ setting: {
 
 ---
 
-### ━ sound.set3DConeOrientation()
-##### @Objective: Sets sound's 3D cone orientation.
+### ━ sound.get3DConeOrientation()
+##### @Objective: Retrieves sound's 3D cone orientation.
 ```lua
-local bool: result = sound.set3DConeOrientation(
-  userdata: sound*,
-  table: orientation
+local table: orientation = sound.get3DConeOrientation(
+  userdata: sound*
 )
 
---Note: orientation table must be strictly in the format as indicated below:
+--Note: orientation table's format is depicted below:
 orientation: {
   float: x = 0,
   float: y = 0,
@@ -158,16 +156,14 @@ orientation: {
 
 ---
 
-### ━ sound.set3DDistanceFilter()
-##### @Objective: Sets sound's 3D distance filter.
+### ━ sound.get3DDistanceFilter()
+##### @Objective: Retrieves sound's 3D distance filter.
 ```lua
-local bool: result = sound.set3DDistanceFilter(
-  userdata: sound*,
-  bool: enable,
-  table: filter
+local bool: enable, table: filter = sound.get3DDistanceFilter(
+  userdata: sound*
 )
 
---Note: filter table must be strictly in the format as indicated below:
+--Note: filter table's format is depicted below:
 filter: {
   float: customLevel = 0,
   float: centerFrequency = 0
