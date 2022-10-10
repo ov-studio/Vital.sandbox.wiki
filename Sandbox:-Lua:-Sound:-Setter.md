@@ -171,7 +171,7 @@ level: {
 ---
 
 ### ━ sound.setMixMatrix()
-##### @Objective: Sets sound's mix output levels.
+##### @Objective: Sets sound's mix matrix.
 ```lua
 local bool: result = sound.setMixMatrix(
   userdata: sound*,
