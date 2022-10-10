@@ -13,7 +13,7 @@ local int: result = sound.getPriority(
 ### ━ sound.getLoopCount()
 ##### @Objective: Retrieves sound's loop count.
 ```lua
-local bool: value = sound.getLoopCount(
+local int: result = sound.getLoopCount(
   userdata: sound*
 )
 ```
