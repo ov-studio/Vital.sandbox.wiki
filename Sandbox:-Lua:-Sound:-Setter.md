@@ -299,3 +299,15 @@ local bool: result = sound.set3DLevel(
   float: value
 )
 ```
+
+---
+
+### ━ sound.set3DRange()
+##### @Objective: Sets sound's level.
+```lua
+local bool: result = sound.set3DRange(
+  userdata: sound*,
+  float: minDistance,
+  float: maxDistance
+)
+```
