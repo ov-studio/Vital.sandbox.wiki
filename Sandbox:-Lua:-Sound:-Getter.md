@@ -80,54 +80,6 @@ local int: positionTick = sound.getPosition(
 
 ---
 
-### ━ sound.setPan()
-##### @Objective: Sets sound's pan.
-```lua
-local bool: result = sound.setPan(
-  userdata: sound*,
-  float: value
-)
-```
-
----
-
-### ━ sound.setMixInputLevels()
-##### @Objective: Sets sound's mix input levels.
-```lua
-local bool: result = sound.setMixInputLevels(
-  userdata: sound*,
-  table: level
-)
-
---Note: level table must be an array of any size consisting float values
-level: {0, 0, 0, 0, ...}
-```
-
----
-
-### ━ sound.setMixOutputLevels()
-##### @Objective: Sets sound's mix output levels.
-```lua
-local bool: result = sound.setMixOutputLevels(
-  userdata: sound*,
-  table: level
-)
-
---Note: level table must be strictly in the format as indicated below:
-level: {
-  float: frontLeft = 0,
-  float: frontRight = 0,
-  float: center = 0,
-  float: lowFrequency = 0,
-  float: surroundLeft = 0,
-  float: surroundRight = 0,
-  float: backLeft = 0,
-  float: backRight = 0
-}
-```
-
----
-
 ### ━ sound.setMixMatrix()
 ##### @Objective: Sets sound's mix output levels.
 ```lua
