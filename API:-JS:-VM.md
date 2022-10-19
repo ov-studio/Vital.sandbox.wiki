@@ -32,7 +32,7 @@ bool result = vm -> destroy();
 ### ━ vm::pop()
 ##### @Objective: Pops specified number of values from top of the stack.
 ```c++
-bool result = vm -> pop(int count = 1);
+void result = vm -> pop(int count = 1);
 ```
 
 ---
