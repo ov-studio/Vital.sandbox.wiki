@@ -32,7 +32,23 @@ bool result = vm -> destroy();
 ### ━ vm::pop()
 ##### @Objective: Pops specified number of values from top of the stack.
 ```c++
-bool result = vm -> pop(int count = 1);
+void result = vm -> pop(int count = 1);
+```
+
+---
+
+### ━ vm::copy()
+##### @Objective: Copies value of specified index and pushes onto the top of stack.
+```c++
+void result = vm -> copy(int index = 1);
+```
+
+---
+
+### ━ vm::move()
+##### @Objective: Moves specified number of values from top of the current stack to the target stack.
+```c++
+void result = vm -> move(vital_vm* target, int index = 1);
 ```
 
 ---
