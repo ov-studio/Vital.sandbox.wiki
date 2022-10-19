@@ -106,6 +106,14 @@ void result = vm -> createNamespace(std::string parent);
 
 ---
 
+### ━ vm::createThread()
+##### @Objective: Pushes a new `thread` at the top of the stack.
+```c++
+void result = vm -> createThread();
+```
+
+---
+
 ### ━ vm::createUserData()
 ##### @Objective: Pushes a new `userdata` at the top of the stack and points it to specified pointer.
 ```c++
