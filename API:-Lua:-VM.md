@@ -37,10 +37,10 @@ void result = vm -> pop(int count = 1);
 
 ---
 
-### ━ vm::copy()
-##### @Objective: Copies value of specified index and pushes onto the top of stack.
+### ━ vm::push()
+##### @Objective: Pushes value of specified index onto the top of the stack.
 ```c++
-void result = vm -> copy(int index = 1);
+void result = vm -> push(int index = 1);
 ```
 
 ---
