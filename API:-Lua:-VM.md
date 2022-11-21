@@ -16,10 +16,10 @@ vital_vm* vm = Vital::Sandbox::Lua::fetchVM(vital_ref* vm);
 
 ## ━ Methods
 
-- [**Checker**](https://github.com/ov-studio/Vital.sandbox/wiki/API:-Lua:-Checker)
-- [**Setter**](https://github.com/ov-studio/Vital.sandbox/wiki/API:-Lua:-Setter)
-- [**Getter**](https://github.com/ov-studio/Vital.sandbox/wiki/API:-Lua:-Getter)
-- [**Pusher**](https://github.com/ov-studio/Vital.sandbox/wiki/API:-Lua:-Pusher)
+- [**Checker**](https://github.com/ov-studio/Vital.sandbox/wiki/API:-Lua:-VM:-Checker)
+- [**Setter**](https://github.com/ov-studio/Vital.sandbox/wiki/API:-Lua:-VM:-Setter)
+- [**Getter**](https://github.com/ov-studio/Vital.sandbox/wiki/API:-Lua:-VM:-Getter)
+- [**Pusher**](https://github.com/ov-studio/Vital.sandbox/wiki/API:-Lua:-VM:-Pusher)
 
 ### ━ vm::destroy()
 ##### @Objective: Destroys targetted vm.
