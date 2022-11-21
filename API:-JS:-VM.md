@@ -16,10 +16,10 @@ vital_vm* vm = Vital::Sandbox::JS::fetchVM(vital_ref* vm);
 
 ## ━ Methods
 
-- [**Checker**](https://github.com/ov-studio/Vital.sandbox/wiki/API:-JS:-Checker)
-- [**Setter**](https://github.com/ov-studio/Vital.sandbox/wiki/API:-JS:-Setter)
-- [**Getter**](https://github.com/ov-studio/Vital.sandbox/wiki/API:-JS:-Getter)
-- [**Pusher**](https://github.com/ov-studio/Vital.sandbox/wiki/API:-JS:-Pusher)
+- [**Checker**](https://github.com/ov-studio/Vital.sandbox/wiki/API:-JS:-VM:-Checker)
+- [**Setter**](https://github.com/ov-studio/Vital.sandbox/wiki/API:-JS:-VM:-Setter)
+- [**Getter**](https://github.com/ov-studio/Vital.sandbox/wiki/API:-JS:-VM:-Getter)
+- [**Pusher**](https://github.com/ov-studio/Vital.sandbox/wiki/API:-JS:-VM:-Pusher)
 
 ### ━ vm::destroy()
 ##### @Objective: Destroys targetted vm.
