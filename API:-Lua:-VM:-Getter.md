@@ -93,7 +93,7 @@ bool result = vm -> getMetaTable(std::string index);
 ### ━ vm::getThread()
 ##### @Objective: Retrieves `thread` value from stack's specified index.
 ```c++
-vital_vm* result = vm -> getThread(int index = 1);
+vital_ref* result = vm -> getThread(int index = 1);
 ```
 
 ---
