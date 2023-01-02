@@ -29,18 +29,18 @@ bool result = vm -> destroy();
 
 ---
 
-### ━ vm::pop()
-##### @Objective: Pops specified number of values from top of the stack.
-```c++
-void result = vm -> pop(int count = 1);
-```
-
----
-
 ### ━ vm::push()
 ##### @Objective: Pushes value of specified index onto the top of the stack.
 ```c++
 void result = vm -> push(int index = 1);
+```
+
+---
+
+### ━ vm::pop()
+##### @Objective: Pops specified number of values from top of the stack.
+```c++
+void result = vm -> pop(int count = 1);
 ```
 
 ---
