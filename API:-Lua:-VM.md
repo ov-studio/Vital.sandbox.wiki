@@ -45,6 +45,15 @@ void result = vm -> push(int index = 1);
 
 ---
 
+### ━ vm::move()
+##### @Objective: Moves specified number of values from top of the current stack to the target stack.
+> ##### ℹ️ To be used for exchanging values back & forth b/w threads of same instance.
+```c++
+void result = vm -> move(vital_vm* target, int index = 1);
+```
+
+---
+
 ### ━ vm::resume()
 ##### @Objective: Resumes specified virtual thread's handler.
 > ##### ⚠️ To be used only with virtual threads.
@@ -59,15 +68,6 @@ void result = vm -> resume();
 > ##### ⚠️ To be used only with virtual threads.
 ```c++
 void result = vm -> pause();
-```
-
----
-
-### ━ vm::move()
-##### @Objective: Moves specified number of values from top of the current stack to the target stack.
-> ##### ℹ️ To be used for exchanging values back & forth b/w threads of same instance.
-```c++
-void result = vm -> move(vital_vm* target, int index = 1);
 ```
 
 ---
