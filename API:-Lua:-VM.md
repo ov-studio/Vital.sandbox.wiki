@@ -29,6 +29,14 @@ bool result = vm -> destroy();
 
 ---
 
+### ━ vm::isVirtualThread()
+##### @Objective: Verifies whether the instance is an virtual thread.
+```c++
+bool result = vm -> isVirtualThread();
+```
+
+---
+
 ### ━ vm::push()
 ##### @Objective: Pushes value of specified index onto the top of the stack.
 ```c++
