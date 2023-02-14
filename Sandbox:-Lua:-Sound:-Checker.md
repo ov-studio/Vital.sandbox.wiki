@@ -1,6 +1,6 @@
 ## ━ APIs
 
-### ━ sound.isPlaying()
+### ━ sound.isPlaying() (Client)
 ##### @Objective: Verifies whether the sound's playing.
 ```lua
 local bool: result = sound.isPlaying(
@@ -10,7 +10,7 @@ local bool: result = sound.isPlaying(
 
 ---
 
-### ━ sound.isPaused()
+### ━ sound.isPaused() (Client)
 ##### @Objective: Verifies whether the sound's paused.
 ```lua
 local bool: result = sound.isPaused(
@@ -20,7 +20,7 @@ local bool: result = sound.isPaused(
 
 ---
 
-### ━ sound.isLooped()
+### ━ sound.isLooped() (Client)
 ##### @Objective: Verifies whether the sound's looped.
 ```lua
 local bool: result = sound.isLooped(
@@ -30,7 +30,7 @@ local bool: result = sound.isLooped(
 
 ---
 
-### ━ sound.isVolumeRamped()
+### ━ sound.isVolumeRamped() (Client)
 ##### @Objective: Verifies whether the sound's volume is ramped.
 ```lua
 local bool: result = sound.isVolumeRamped(
@@ -40,7 +40,7 @@ local bool: result = sound.isVolumeRamped(
 
 ---
 
-### ━ sound.isMuted()
+### ━ sound.isMuted() (Client)
 ##### @Objective: Verifies whether the sound's muted.
 ```lua
 local bool: result = sound.isMuted(
@@ -50,7 +50,7 @@ local bool: result = sound.isMuted(
 
 ---
 
-### ━ sound.is3D()
+### ━ sound.is3D() (Client)
 ##### @Objective: Verifies whether the sound's in 3D mode.
 ```lua
 local bool: result = sound.is3D(
