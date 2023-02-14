@@ -8,7 +8,7 @@ Want to build a game/server focusing heavily on music? footpath sound for your c
 
 ## ━ APIs
 
-### ━ sound.create() (Shared)
+### ━ sound.create() (Client)
 ##### @Objective: Creates a sound entity.
 ```lua
 local userdata: sound* = sound.create(
@@ -18,7 +18,7 @@ local userdata: sound* = sound.create(
 
 ---
 
-### ━ sound.destroy() (Shared)
+### ━ sound.destroy() (Client)
 ##### @Objective: Destroys an existing sound entity.
 ```lua
 local bool: result = sound.destroy(
@@ -28,7 +28,7 @@ local bool: result = sound.destroy(
 
 ---
 
-### ━ sound.play() (Shared)
+### ━ sound.play() (Client)
 ##### @Objective: Plays an existing sound entity.
 ```lua
 local bool: result = sound.play(
@@ -38,7 +38,7 @@ local bool: result = sound.play(
 
 ---
 
-### ━ sound.stop() (Shared)
+### ━ sound.stop() (Client)
 ##### @Objective: Stops an existing sound entity.
 ```lua
 local bool: result = sound.stop(
