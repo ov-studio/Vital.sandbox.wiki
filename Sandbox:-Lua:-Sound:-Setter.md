@@ -1,6 +1,6 @@
 ## ━ APIs
 
-### ━ sound.setPriority()
+### ━ sound.setPriority() (Client)
 ##### @Objective: Sets sound's priority.
 ```lua
 local bool: result = sound.setPriority(
@@ -11,7 +11,7 @@ local bool: result = sound.setPriority(
 
 ---
 
-### ━ sound.setPaused()
+### ━ sound.setPaused() (Client)
 ##### @Objective: Sets sound's pause state.
 ```lua
 local bool: result = sound.setPaused(
@@ -22,7 +22,7 @@ local bool: result = sound.setPaused(
 
 ---
 
-### ━ sound.setLooped()
+### ━ sound.setLooped() (Client)
 ##### @Objective: Sets sound's loop state.
 ```lua
 local bool: result = sound.setLooped(
@@ -33,7 +33,7 @@ local bool: result = sound.setLooped(
 
 ---
 
-### ━ sound.setLoopCount()
+### ━ sound.setLoopCount() (Client)
 ##### @Objective: Sets sound's loop count.
 ```lua
 local bool: result = sound.setLoopCount(
@@ -44,7 +44,7 @@ local bool: result = sound.setLoopCount(
 
 ---
 
-### ━ sound.setLoopPoint()
+### ━ sound.setLoopPoint() (Client)
 ##### @Objective: Sets sound's loop point.
 ```lua
 local bool: result = sound.setLoopPoint(
@@ -56,7 +56,7 @@ local bool: result = sound.setLoopPoint(
 
 ---
 
-### ━ sound.setPitch()
+### ━ sound.setPitch() (Client)
 ##### @Objective: Sets sound's pitch.
 ```lua
 local bool: result = sound.setPitch(
@@ -67,7 +67,7 @@ local bool: result = sound.setPitch(
 
 ---
 
-### ━ sound.setFrequency()
+### ━ sound.setFrequency() (Client)
 ##### @Objective: Sets sound's frequency.
 ```lua
 local bool: result = sound.setFrequency(
@@ -78,7 +78,7 @@ local bool: result = sound.setFrequency(
 
 ---
 
-### ━ sound.setVolume()
+### ━ sound.setVolume() (Client)
 ##### @Objective: Sets sound's volume.
 ```lua
 local bool: result = sound.setVolume(
@@ -89,7 +89,7 @@ local bool: result = sound.setVolume(
 
 ---
 
-### ━ sound.setVolumeRamped()
+### ━ sound.setVolumeRamped() (Client)
 ##### @Objective: Sets sound's volume's ramp state.
 ```lua
 local bool: result = sound.setVolumeRamped(
@@ -100,7 +100,7 @@ local bool: result = sound.setVolumeRamped(
 
 ---
 
-### ━ sound.setMuted()
+### ━ sound.setMuted() (Client)
 ##### @Objective: Sets sound's mute state.
 ```lua
 local bool: result = sound.setMuted(
@@ -111,7 +111,7 @@ local bool: result = sound.setMuted(
 
 ---
 
-### ━ sound.setPosition()
+### ━ sound.setPosition() (Client)
 ##### @Objective: Sets sound's playback position.
 ```lua
 local bool: result = sound.setPosition(
@@ -122,7 +122,7 @@ local bool: result = sound.setPosition(
 
 ---
 
-### ━ sound.setPan()
+### ━ sound.setPan() (Client)
 ##### @Objective: Sets sound's pan.
 ```lua
 local bool: result = sound.setPan(
@@ -133,7 +133,7 @@ local bool: result = sound.setPan(
 
 ---
 
-### ━ sound.setMixInputLevels()
+### ━ sound.setMixInputLevels() (Client)
 ##### @Objective: Sets sound's mix input levels.
 ```lua
 local bool: result = sound.setMixInputLevels(
@@ -147,7 +147,7 @@ level: {0, 0, 0, 0, ...}
 
 ---
 
-### ━ sound.setMixOutputLevels()
+### ━ sound.setMixOutputLevels() (Client)
 ##### @Objective: Sets sound's mix output levels.
 ```lua
 local bool: result = sound.setMixOutputLevels(
@@ -170,7 +170,7 @@ level: {
 
 ---
 
-### ━ sound.setMixMatrix()
+### ━ sound.setMixMatrix() (Client)
 ##### @Objective: Sets sound's mix matrix.
 ```lua
 local bool: result = sound.setMixMatrix(
@@ -189,7 +189,7 @@ matrix: {
 
 ---
 
-### ━ sound.set3D()
+### ━ sound.set3D() (Client)
 ##### @Objective: Sets sound's 3D state.
 ```lua
 local bool: result = sound.set3D(
@@ -200,7 +200,7 @@ local bool: result = sound.set3D(
 
 ---
 
-### ━ sound.set3DAttributes()
+### ━ sound.set3DAttributes() (Client)
 ##### @Objective: Sets sound's 3D attributes.
 ```lua
 local bool: result = sound.set3DAttributes(
@@ -226,7 +226,7 @@ velocity: {
 
 ---
 
-### ━ sound.set3DConeSettings()
+### ━ sound.set3DConeSettings() (Client)
 ##### @Objective: Sets sound's 3D cone settings.
 ```lua
 local bool: result = sound.set3DConeSettings(
@@ -244,7 +244,7 @@ setting: {
 
 ---
 
-### ━ sound.set3DConeOrientation()
+### ━ sound.set3DConeOrientation() (Client)
 ##### @Objective: Sets sound's 3D cone orientation.
 ```lua
 local bool: result = sound.set3DConeOrientation(
@@ -262,7 +262,7 @@ orientation: {
 
 ---
 
-### ━ sound.set3DDistanceFilter()
+### ━ sound.set3DDistanceFilter() (Client)
 ##### @Objective: Sets sound's 3D distance filter.
 ```lua
 local bool: result = sound.set3DDistanceFilter(
@@ -280,7 +280,7 @@ filter: {
 
 ---
 
-### ━ sound.set3DDopplerLevel()
+### ━ sound.set3DDopplerLevel() (Client)
 ##### @Objective: Sets sound's 3D doppler level.
 ```lua
 local bool: result = sound.set3DDopplerLevel(
@@ -291,7 +291,7 @@ local bool: result = sound.set3DDopplerLevel(
 
 ---
 
-### ━ sound.set3DLevel()
+### ━ sound.set3DLevel() (Client)
 ##### @Objective: Sets sound's 3D level.
 ```lua
 local bool: result = sound.set3DLevel(
@@ -302,7 +302,7 @@ local bool: result = sound.set3DLevel(
 
 ---
 
-### ━ sound.set3DRange()
+### ━ sound.set3DRange() (Client)
 ##### @Objective: Sets sound's 3D range.
 ```lua
 local bool: result = sound.set3DRange(
@@ -314,7 +314,7 @@ local bool: result = sound.set3DRange(
 
 ---
 
-### ━ sound.set3DOcclusion()
+### ━ sound.set3DOcclusion() (Client)
 ##### @Objective: Sets sound's 3D occlusion.
 ```lua
 local bool: result = sound.set3DOcclusion(
@@ -331,7 +331,7 @@ occlusion: {
 
 ---
 
-### ━ sound.set3DSpread()
+### ━ sound.set3DSpread() (Client)
 ##### @Objective: Sets sound's 3D spread.
 ```lua
 local bool: result = sound.set3DSpread(
