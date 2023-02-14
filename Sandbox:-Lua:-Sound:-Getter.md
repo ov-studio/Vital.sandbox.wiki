@@ -1,6 +1,6 @@
 ## ━ APIs
 
-### ━ sound.getPriority()
+### ━ sound.getPriority() (Client)
 ##### @Objective: Retrieves sound's priority.
 ```lua
 local int: result = sound.getPriority(
@@ -10,7 +10,7 @@ local int: result = sound.getPriority(
 
 ---
 
-### ━ sound.getLoopCount()
+### ━ sound.getLoopCount() (Client)
 ##### @Objective: Retrieves sound's loop count.
 ```lua
 local int: result = sound.getLoopCount(
@@ -20,7 +20,7 @@ local int: result = sound.getLoopCount(
 
 ---
 
-### ━ sound.getLoopPoint()
+### ━ sound.getLoopPoint() (Client)
 ##### @Objective: Retrieves sound's loop point.
 ```lua
 local int: startTick, int: endTick = sound.getLoopPoint(
@@ -30,7 +30,7 @@ local int: startTick, int: endTick = sound.getLoopPoint(
 
 ---
 
-### ━ sound.getPitch()
+### ━ sound.getPitch() (Client)
 ##### @Objective: Retrieves sound's pitch.
 ```lua
 local float: result = sound.getPitch(
@@ -40,7 +40,7 @@ local float: result = sound.getPitch(
 
 ---
 
-### ━ sound.getFrequency()
+### ━ sound.getFrequency() (Client)
 ##### @Objective: Retrieves sound's frequency.
 ```lua
 local float: result = sound.getFrequency(
@@ -50,7 +50,7 @@ local float: result = sound.getFrequency(
 
 ---
 
-### ━ sound.getVolume()
+### ━ sound.getVolume() (Client)
 ##### @Objective: Retrieves sound's volume.
 ```lua
 local float: result = sound.getVolume(
@@ -60,7 +60,7 @@ local float: result = sound.getVolume(
 
 ---
 
-### ━ sound.getAudibility()
+### ━ sound.getAudibility() (Client)
 ##### @Objective: Retrieves sound's audibility.
 ```lua
 local float: result = sound.getAudibility(
@@ -70,7 +70,7 @@ local float: result = sound.getAudibility(
 
 ---
 
-### ━ sound.getPosition()
+### ━ sound.getPosition() (Client)
 ##### @Objective: Retrieves sound's playback position.
 ```lua
 local int: positionTick = sound.getPosition(
@@ -80,7 +80,7 @@ local int: positionTick = sound.getPosition(
 
 ---
 
-### ━ sound.getMixMatrix()
+### ━ sound.getMixMatrix() (Client)
 ##### @Objective: Retrieves sound's mix matrix.
 ```lua
 local table: matrix = sound.getMixMatrix(
@@ -98,7 +98,7 @@ matrix: {
 
 ---
 
-### ━ sound.get3DAttributes()
+### ━ sound.get3DAttributes() (Client)
 ##### @Objective: Retrieves sound's 3D attributes.
 ```lua
 local table: position, table: velocity = sound.get3DAttributes(
@@ -122,7 +122,7 @@ velocity: {
 
 ---
 
-### ━ sound.get3DConeSettings()
+### ━ sound.get3DConeSettings() (Client)
 ##### @Objective: Retrieves sound's 3D cone settings.
 ```lua
 local table: setting = sound.get3DConeSettings(
@@ -139,7 +139,7 @@ setting: {
 
 ---
 
-### ━ sound.get3DConeOrientation()
+### ━ sound.get3DConeOrientation() (Client)
 ##### @Objective: Retrieves sound's 3D cone orientation.
 ```lua
 local table: orientation = sound.get3DConeOrientation(
@@ -156,7 +156,7 @@ orientation: {
 
 ---
 
-### ━ sound.get3DDistanceFilter()
+### ━ sound.get3DDistanceFilter() (Client)
 ##### @Objective: Retrieves sound's 3D distance filter.
 ```lua
 local bool: isEnabled, table: filter = sound.get3DDistanceFilter(
@@ -172,7 +172,7 @@ filter: {
 
 ---
 
-### ━ sound.get3DDopplerLevel()
+### ━ sound.get3DDopplerLevel() (Client)
 ##### @Objective: Retrieves sound's 3D doppler level.
 ```lua
 local float: result = sound.get3DDopplerLevel(
@@ -182,7 +182,7 @@ local float: result = sound.get3DDopplerLevel(
 
 ---
 
-### ━ sound.get3DLevel()
+### ━ sound.get3DLevel() (Client)
 ##### @Objective: Retrieves sound's 3D level.
 ```lua
 local float: result = sound.get3DLevel(
@@ -192,7 +192,7 @@ local float: result = sound.get3DLevel(
 
 ---
 
-### ━ sound.get3DRange()
+### ━ sound.get3DRange() (Client)
 ##### @Objective: Retrieves sound's 3D range.
 ```lua
 local float: minDistance, float: maxDistance = sound.get3DRange(
@@ -202,7 +202,7 @@ local float: minDistance, float: maxDistance = sound.get3DRange(
 
 ---
 
-### ━ sound.get3DOcclusion()
+### ━ sound.get3DOcclusion() (Client)
 ##### @Objective: Retrieves sound's 3D occlusion.
 ```lua
 local table: occlusion = sound.get3DOcclusion(
@@ -218,7 +218,7 @@ occlusion: {
 
 ---
 
-### ━ sound.get3DSpread()
+### ━ sound.get3DSpread() (Client)
 ##### @Objective: Retrieves sound's 3D spread.
 ```lua
 local float: result = sound.get3DSpread(
