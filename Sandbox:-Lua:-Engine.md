@@ -31,7 +31,7 @@ local int: result = engine.getClientTick()
 ### ━ engine.loadString() (Client)
 ##### @Objective: Loads the buffer into the VM.
 ```lua
-local bool: result = engine.loadString(string: buffr)
+local bool: result = engine.loadString(string: buffer)
 ```
 
 ---
