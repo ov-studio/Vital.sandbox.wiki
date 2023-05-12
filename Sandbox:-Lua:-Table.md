@@ -6,6 +6,15 @@ Lua's way to simulate `Arrays`, `Objects` & `Classes` is possible only via `Tabl
 > ### ℹ️ Note:
 > **Our extensions are written with backwards compatibility in mind; Expect your previous code to work as usual! However we recommend upgrading to newer syntax.**
 
+### ━ table.length() (Shared)
+##### @Objective: Retrieves length of specified table.
+```lua
+--Note: This takes nil/false values into consideration too!
+local table: result = table.length(
+  table: baseTable
+)
+```
+
 ---
 
 ### ━ table.pack() (Shared)
