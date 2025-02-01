@@ -10,12 +10,6 @@
    - Streamlined asynchronous programming patterns.
    By implementing this approach, developers can efficiently manage and execute multiple tasks without blocking the main thread, ensuring responsive and scalable application performance.
 
-## » Importing
-   Add the below code globally once in either of the shared `.lua` script of the resource you want to use within:
-   ```lua
-   loadstring(exports.assetify_library:import("threader"))()
-   ```
-
 ## » APIs
 
    * ## assetify.thread:getType() - *shared*
