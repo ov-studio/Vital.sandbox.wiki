@@ -20,7 +20,7 @@
 ### ━ Sandboxes
   - **━ Lua:**
     - [Namespace](https://github.com/ov-studio/Vital.sandbox/wiki/Sandbox:-Lua:-Namespace)
-    - [Thread](https://github.com/ov-studio/Vital.sandbox/wiki/Sandbox:-Lua:-Thread)
+    - [Threader](https://github.com/ov-studio/Vital.sandbox/wiki/Sandbox:-Lua:-Threader)
     - [Timer](https://github.com/ov-studio/Vital.sandbox/wiki/Sandbox:-Lua:-Timer)
     - [Table](https://github.com/ov-studio/Vital.sandbox/wiki/Sandbox:-Lua:-Table)
     - [Math](https://github.com/ov-studio/Vital.sandbox/wiki/Sandbox:-Lua:-Math)
