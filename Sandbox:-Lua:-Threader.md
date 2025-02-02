@@ -12,43 +12,43 @@
 
 ## » APIs
 
-   * ## assetify.thread:getType() - *shared*
+   * ## thread:getType() - *shared*
       ✨ *Retrieve's instance's type.*<br>
       ```lua
       local string: type = self:getType()
       ```
 
-   * ## assetify.thread:getThread() - *shared*
+   * ## thread:getThread() - *shared*
       ✨ *Retrieve's current running thread.*<br>
       ```lua
-      local thread: cThread = assetify.thread:getThread()
+      local thread: cThread = thread:getThread()
       ```
 
-   * ## assetify.thread:create() - *shared*
+   * ## thread:create() - *shared*
       ✨ *Creates a new thread.*<br>
       💡 *Altform: `async()`*
       ```lua
-      local thread: cThread = assetify.thread:create(
+      local thread: cThread = thread:create(
          function: exec
       )
       ```
 
-   * ## assetify.thread:createHeartbeat() - *shared*
+   * ## thread:createHeartbeat() - *shared*
       ✨ *Creates a new heartbeat.*<br>
       💡 *Altform: `heartbeat()`*
       ```lua
-      local thread: cThread = assetify.thread:createHeartbeat(
+      local thread: cThread = thread:createHeartbeat(
          function: conditionExec,
          function: exec,
          int = rate
       )
       ```
 
-   * ## assetify.thread:createPromise() - *shared*
+   * ## thread:createPromise() - *shared*
       ✨ *Creates a new promise.*<br>
       💡 *Altform: `promise()`*
       ```lua
-      local promise: cPromise = assetify.thread:createPromise(
+      local promise: cPromise = thread:createPromise(
          function: callback(resolve, reject), --Optional: Thread instance is passed as param if Async is enabled; i.e, callback(cThread, resolve, reject)
          table: {
             isAsync = false, --Optional: Bool flag indicating whether the handle should be asynchronous
@@ -62,25 +62,25 @@
       }
       ```
 
-   * ## assetify.thread:destroy() - *shared*
+   * ## thread:destroy() - *shared*
       ✨ *Destroys an existing thread.*<br>
       ```lua
       local bool: result = self:destroy()
       ```
 
-   * ## assetify.thread:pause() - *shared*
+   * ## thread:pause() - *shared*
       ✨ *Pauses the current thread.*<br>
       ```lua
-      local bool: result = assetify.thread:pause()
+      local bool: result = thread:pause()
       ```
 
-   * ## assetify.thread:status() - *shared*
+   * ## thread:status() - *shared*
       ✨ *Retrieves the status of a specified thread.*
       ```lua
       local string: status = self:status()
       ```
 
-   * ## assetify.thread:resume() - *shared*
+   * ## thread:resume() - *shared*
       ✨ *Resumes a paused thread.*
 
       - **Syntax #1**
@@ -99,7 +99,7 @@
          )
          ```
 
-   * ## assetify.thread:sleep() - *shared*
+   * ## thread:sleep() - *shared*
       ✨ *Pauses the current thread for specified duration.*<br>
       💡 *Altform: `sleep()`*
       ```lua
@@ -108,7 +108,7 @@
       )
       ```
 
-   * ## assetify.thread:await() - *shared*
+   * ## thread:await() - *shared*
       ✨ *Pauses the current thread & awaits the exec to be resolved.*<br>
       💡 *Altform: `await()`*
       ```lua
@@ -117,7 +117,7 @@
       )
       ```
 
-   * ## assetify.thread:try() - *shared*
+   * ## thread:try() - *shared*
       ✨ *Safely executes provided handle while catching its exceptions.*<br>
       💡 *Altform: `try()`*
       ```lua
