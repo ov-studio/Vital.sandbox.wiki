@@ -1,9 +1,9 @@
 ## ━ APIs
 
-### ━ Vital::Sandbox::Lua::API::onErrorHandle()
+### ━ Vital::Sandbox::Lua::API::createErrorHandle()
 ##### @Objective: Attaches an error handler.
 ```c++
-bool result = Vital::Sandbox::Lua::API::onErrorHandle(std::function<void(std::string&)> exec);
+bool result = Vital::Sandbox::Lua::API::createErrorHandle(std::function<void(std::string&)> exec);
 ```
 
 ---
