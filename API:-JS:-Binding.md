@@ -1,9 +1,9 @@
 ## ━ APIs
 
-### ━ Vital::Sandbox::JS::API::onErrorHandle()
+### ━ Vital::Sandbox::JS::API::createErrorHandle()
 ##### @Objective: Attaches an error handler.
 ```c++
-bool result = Vital::Sandbox::JS::API::onErrorHandle(std::function<void(std::string&)> exec);
+bool result = Vital::Sandbox::JS::API::createErrorHandle(std::function<void(std::string&)> exec);
 ```
 
 ---
