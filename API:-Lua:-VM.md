@@ -66,7 +66,7 @@ void result = vm -> move(vital_vm* target, int index = 1);
 ##### @Objective: Resumes specified virtual thread's handler.
 > ##### ⚠️ To be used only with virtual threads.
 ```c++
-void result = vm -> resume();
+void result = vm -> resume(int count = 0);
 ```
 
 ---
@@ -75,7 +75,7 @@ void result = vm -> resume();
 ##### @Objective: Pauses specified virtual thread's handler.
 > ##### ⚠️ To be used only with virtual threads.
 ```c++
-void result = vm -> pause();
+void result = vm -> pause(int count = 0);
 ```
 
 ---
