@@ -14,6 +14,14 @@ vital_vm* vm = new Vital::Sandbox::JS::create();
 vital_vm* vm = Vital::Sandbox::JS::fetchVM(vital_ref* vm);
 ```
 
+---
+
+### ━ Vital::Sandbox::JS::toVM()
+##### @Objective: Retrieves VM equivalent.
+```c++
+vital_vm* vm = Vital::Sandbox::JS::fetchVM(void* vm);
+```
+
 ## ━ Methods
 
 - [**Checker**](https://github.com/ov-studio/Vital.sandbox/wiki/API:-JS:-VM:-Checker)
