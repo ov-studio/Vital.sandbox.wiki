@@ -17,7 +17,7 @@ vital_vm* vm = Vital::Sandbox::JS::fetchVM(vital_ref* vm);
 ---
 
 ### ━ Vital::Sandbox::JS::toVM()
-##### @Objective: Retrieves VM equivalent.
+##### @Objective: Retrieves valid VM equivalent.
 ```c++
 vital_vm* vm = Vital::Sandbox::JS::fetchVM(void* vm);
 ```
