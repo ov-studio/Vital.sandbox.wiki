@@ -14,6 +14,14 @@ vital_vm* vm = new Vital::Sandbox::Lua::create();
 vital_vm* vm = Vital::Sandbox::Lua::fetchVM(vital_ref* vm);
 ```
 
+---
+
+### ━ Vital::Sandbox::Lua::toVM()
+##### @Objective: Retrieves valid VM equivalent.
+```c++
+vital_vm* vm = Vital::Sandbox::Lua::fetchVM(void* vm);
+```
+
 ## ━ Methods
 
 - [**Checker**](https://github.com/ov-studio/Vital.sandbox/wiki/API:-Lua:-VM:-Checker)
