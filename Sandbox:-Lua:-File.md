@@ -4,16 +4,6 @@ File module simulates file system as may have been observed in other languages (
 
 ## ━ APIs
 
-### ━ file.resolve() (Shared)
-##### @Objective: Resolves & returns resolved path.
-```lua
-local string: result = file.resolve(
-  string: path
-)
-```
-
----
-
 ### ━ file.exists() (Shared)
 ##### @Objective: Verifies whether the specified file exists.
 ```lua
