@@ -9,7 +9,3 @@
   - [Getting Started](https://github.com/ov-studio/Vital.sandbox/wiki/API:-Lua:-Getting-Started)
   - [Binding](https://github.com/ov-studio/Vital.sandbox/wiki/API:-Lua:-Binding)
   - [VM](https://github.com/ov-studio/Vital.sandbox/wiki/API:-Lua:-VM)
-- **JS**:
-  - [Getting Started](https://github.com/ov-studio/Vital.sandbox/wiki/API:-JS:-Getting-Started)
-  - [Binding](https://github.com/ov-studio/Vital.sandbox/wiki/API:-JS:-Binding)
-  - [VM](https://github.com/ov-studio/Vital.sandbox/wiki/API:-JS:-VM)
