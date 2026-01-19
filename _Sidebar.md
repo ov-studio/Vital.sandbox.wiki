@@ -7,7 +7,7 @@
     - [Getter](https://github.com/ov-studio/Vital.sandbox/wiki/API:-Lua:-VM:-Getter)
     - [Pusher](https://github.com/ov-studio/Vital.sandbox/wiki/API:-Lua:-VM:-Pusher)
     - [Registerer](https://github.com/ov-studio/Vital.sandbox/wiki/API:-Lua:-VM:-Registerer)
-### ━ Sandboxes
+### ━ Features:
   - [Namespace](https://github.com/ov-studio/Vital.sandbox/wiki/Sandbox:-Lua:-Namespace)
   - [Threader](https://github.com/ov-studio/Vital.sandbox/wiki/Sandbox:-Lua:-Threader)
   - [Timer](https://github.com/ov-studio/Vital.sandbox/wiki/Sandbox:-Lua:-Timer)
