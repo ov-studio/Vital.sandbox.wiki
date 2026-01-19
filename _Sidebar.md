@@ -8,15 +8,6 @@
       - [Getter](https://github.com/ov-studio/Vital.sandbox/wiki/API:-Lua:-VM:-Getter)
       - [Pusher](https://github.com/ov-studio/Vital.sandbox/wiki/API:-Lua:-VM:-Pusher)
       - [Registerer](https://github.com/ov-studio/Vital.sandbox/wiki/API:-Lua:-VM:-Registerer)
-  - **━ JS**
-    - [Getting Started](https://github.com/ov-studio/Vital.sandbox/wiki/API:-JS:-Getting-Started)
-    - [Binding](https://github.com/ov-studio/Vital.sandbox/wiki/API:-JS:-Binding)
-    - [VM](https://github.com/ov-studio/Vital.sandbox/wiki/API:-JS:-VM)
-      - [Checker](https://github.com/ov-studio/Vital.sandbox/wiki/API:-JS:-VM:-Checker)
-      - [Setter](https://github.com/ov-studio/Vital.sandbox/wiki/API:-JS:-VM:-Setter)
-      - [Getter](https://github.com/ov-studio/Vital.sandbox/wiki/API:-JS:-VM:-Getter)
-      - [Pusher](https://github.com/ov-studio/Vital.sandbox/wiki/API:-JS:-VM:-Pusher)
-      - [Registerer](https://github.com/ov-studio/Vital.sandbox/wiki/API:-JS:-VM:-Registerer)
 ### ━ Sandboxes
   - **━ Lua:**
     - [Namespace](https://github.com/ov-studio/Vital.sandbox/wiki/Sandbox:-Lua:-Namespace)
@@ -34,4 +25,3 @@
       - [Checker](https://github.com/ov-studio/Vital.sandbox/wiki/Sandbox:-Lua:-Sound:-Checker)
       - [Setter](https://github.com/ov-studio/Vital.sandbox/wiki/Sandbox:-Lua:-Sound:-Setter)
       - [Getter](https://github.com/ov-studio/Vital.sandbox/wiki/Sandbox:-Lua:-Sound:-Getter)
-  - **━ JS:**
